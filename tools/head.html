@@ -2,6 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>書架 英単語</title>
 <meta name="claude:search" content="市販の英単語帳12冊ぶん、5,988語を1つにまとめた自分用の英単語アプリ。システム英単語、ターゲット、LEAP、鉄壁、単語王、パス単・EX準1級から本を選び、番号順に20語ずつ進める。英→日・日→英・前置詞と熟語・多義語・つづり・カードを切り替えられ、答えたあとの解説に熟語と使い方が出る。中央大学法学部の英語に必要な知識入り。スマホの縦画面用。">
@@ -42,6 +43,7 @@ input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--card)
 .dots{display:inline-flex;gap:4px}.dots i{width:7px;height:7px;border-radius:50%;border:1px solid var(--line)}.dots .on{background:var(--br);border-color:var(--br)}.dots .bad{background:var(--ng);border-color:var(--ng)}
 .nums{display:grid;grid-template-columns:repeat(3,1fr);margin:20px 0 26px}.nums div{text-align:center;font-size:13px;color:var(--sub)}.nums div+div{border-left:1px solid var(--line)}.nums b{display:block;font:300 44px/1.1 SSerifL,var(--ga);color:var(--ink)}
 .week{display:grid;grid-template-columns:repeat(14,1fr);gap:6px;height:100px;align-items:end;margin:8px 0 26px}.week div{display:flex;flex-direction:column;justify-content:end;height:100%;text-align:center;font:400 12px var(--en);color:var(--sub)}.week i{display:block;background:var(--br);min-height:1px;margin-bottom:4px}
+.fc{grid-template-columns:repeat(8,1fr)}.week em{font:400 13px var(--en);color:var(--ink)}#mem{font-size:15px;margin:8px 0 14px}.pc{font:600 1.25em var(--en);color:var(--br);margin:0 .15em}.cv{display:block;width:100%;margin:8px 0 4px;overflow:visible}.cv polyline{fill:none;stroke:var(--br);stroke-width:2}.cv circle{fill:var(--ink)}.cv .gl{stroke:var(--sub);stroke-width:1;stroke-dasharray:2 4}.sh3{font:600 18px/1.4 var(--mi);margin:26px 0 -6px;padding-top:18px;border-top:1px solid var(--line)}
 .opt{display:grid;gap:8px;margin:18px 0}.opt>span{font-size:13px;color:var(--sub)}.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{border:1px solid var(--line);font-size:15px;padding:6px 13px}.chips [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .rng{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center}.rng input{text-align:center;font-family:var(--en);font-size:18px}
 #study{position:absolute;inset:0;background:var(--bg);z-index:20;display:none;flex-direction:column}#study.on{display:flex}
@@ -89,7 +91,7 @@ input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--card)
 </section>
 <section class="view" id="v-map"><header class="vh"><div><h2>ステージ</h2><p id="mb"></p></div><span id="mh"></span></header><div id="grid"></div></section>
 <section class="view" id="v-list"><div class="fil"><input id="q" type="search" placeholder="英語・日本語・番号" aria-label="単語をさがす"><select id="f" aria-label="しぼりこみ"><option value="all">すべて</option><option value="weak">苦手</option><option value="new">未学習</option><option value="ok">覚えた</option></select></div><p class="cnt" id="lc"></p><div id="list"></div></section>
-<section class="view" id="v-set"><header class="vh"><div><h2>記録</h2><p>12冊を通した数</p></div></header><div class="nums" id="nums"></div><p class="cnt">直近14日に解いた数</p><div class="week" id="week"></div>
+<section class="view" id="v-set"><header class="vh"><div><h2>記録</h2><p>12冊を通した数</p></div></header><div class="nums" id="nums"></div><h2>忘却曲線</h2><div id="mem"></div><p class="cnt">これから1週間の復習</p><div class="week fc" id="fc"></div><p class="cnt">直近14日に解いた数</p><div class="week" id="week"></div>
 <h2>設定</h2><div class="opt"><span>入試の日</span><input type="date" id="exd" aria-label="入試の日"></div><div id="opts"></div>
 <p class="cnt" id="sync">記録はこの端末に保存されています。</p><p style="margin-top:14px"><button id="reset" style="border:1px solid var(--ng);color:var(--ng)">学習記録をリセット</button></p>
 <p class="cnt" style="margin-top:18px">意味・例文・解説はすべて書き下ろしで、各単語帳の文章は使っていません。番号は各単語帳の見出し語の順です。</p></section>
