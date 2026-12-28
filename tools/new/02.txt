@@ -1,0 +1,236 @@
+makeup|名|化粧；構成|wear makeup=化粧をしている;genetic makeup=遺伝子構成|She rarely wears makeup.|彼女はめったに化粧をしない。
+limb|名|手足；大枝|out on a limb=孤立して不利な立場で|He lost a limb in the war.|彼は戦争で手足の1本を失った。
+odor|名|におい；臭気|body odor=体臭|A strange odor came from the kitchen.|台所から変なにおいがした。
+laundry|名|洗濯物；洗濯|do the laundry=洗濯をする|I do the laundry on Sundays.|私は日曜日に洗濯をする。
+nonsense|名|ばかげたこと|talk nonsense=ばかなことを言う|Don't talk nonsense.|ばかなことを言うな。
+hospitality|名|もてなし|hospitality industry=接客業|Thank you for your warm hospitality.|温かいおもてなしに感謝します。
+librarian|名|図書館員；司書|a school librarian=学校司書|The librarian helped me find the book.|司書が本を探すのを手伝ってくれた。
+legitimate|形|合法的な；正当な|a legitimate reason=正当な理由|He has a legitimate reason for being late.|彼の遅刻には正当な理由がある。
+weird|形|奇妙な|a weird dream=奇妙な夢|I had a weird dream last night.|昨夜奇妙な夢を見た。
+accidental|形|偶然の|accidental death=事故死|The discovery was accidental.|その発見は偶然だった。
+uneasy|形|不安な；落ち着かない|feel uneasy about 〜=〜を不安に思う|She felt uneasy about the future.|彼女は将来に不安を感じた。
+jealous|形|嫉妬した|be jealous of 〜=〜をねたむ|He is jealous of his brother's success.|彼は兄の成功をねたんでいる。
+swift|形|迅速な|a swift response=迅速な対応|The police took swift action.|警察は迅速に行動した。
+crude|形|粗雑な；天然のままの|crude oil=原油|The price of crude oil has risen.|原油価格が上がった。
+sore|形|痛い|have a sore throat=のどが痛い;a sore point=触れられたくない点|My legs are sore from running.|走ったので脚が痛い。
+vain|形|むだな；うぬぼれの強い|in vain=むだに|He tried in vain to open the door.|彼はドアを開けようとしたがだめだった。
+susceptible|形|影響を受けやすい|be susceptible to 〜=〜の影響を受けやすい|Old people are susceptible to colds.|お年寄りは風邪をひきやすい。
+snap|動・名|ポキッと折れる；写真を撮る；きつく言う|snap at 〜=〜にきつく言う;snap one's fingers=指を鳴らす|The branch snapped in the wind.|枝が風でポキッと折れた。
+carve|動|を彫る；を切り分ける|carve A out of B=BからAを彫る|He carved a bird out of wood.|彼は木で鳥を彫った。
+addict|名|中毒者；熱中者|drug addict=薬物中毒者|He became a game addict.|彼はゲーム中毒になった。
+inhibit|動|を抑制する|inhibit A from doing=Aが〜するのを妨げる|The drug inhibits the growth of cancer.|その薬はがんの成長を抑える。
+roam|動|歩き回る|roam around 〜=〜を歩き回る|Wild horses roam the plains.|野生の馬が平原を歩き回る。
+coincide|動|同時に起こる；一致する|coincide with 〜=〜と同時に起こる|The festival coincides with my birthday.|その祭りは私の誕生日と重なる。
+cling|動|しがみつく|cling to 〜=〜にしがみつく|The child clung to his mother.|子どもは母親にしがみついた。
+inquire|動|尋ねる|inquire about 〜=〜について尋ねる;inquire into 〜=〜を調査する|I called to inquire about the job.|仕事について問い合わせるため電話した。
+sprawl|動・名|だらしなく広がる；（都市の）無秩序な拡大|urban sprawl=都市のスプロール現象|The city sprawls along the coast.|その街は海岸沿いに広がっている。
+converse|動・形|会話する；逆の|converse with 〜=〜と会話する|He can converse in three languages.|彼は3つの言語で会話できる。
+frown|動・名|眉をひそめる；しかめ面|frown on 〜=〜に難色を示す|She frowned at the bad news.|彼女は悪い知らせに眉をひそめた。
+enlightenment|名|啓発；（the E〜）啓蒙運動|the Age of Enlightenment=啓蒙時代|The book brought me enlightenment.|その本は私を啓発してくれた。
+bureau|名|（官庁の）局；事務所|travel bureau=旅行案内所|The bureau collects weather data.|その局は気象データを集めている。
+toll|名|通行料；死傷者数；損害|death toll=死者数;take a toll on 〜=〜に大きな被害を与える|Overwork took a toll on his health.|過労は彼の健康をむしばんだ。
+discourse|名|談話；論説|public discourse=公の議論|The book changed public discourse on race.|その本は人種をめぐる公の議論を変えた。
+arithmetic|名|算数；計算|mental arithmetic=暗算|He is good at mental arithmetic.|彼は暗算が得意だ。
+glossary|名|用語集|a glossary of terms=用語集|See the glossary at the back of the book.|巻末の用語集を見なさい。
+anthropology|名|人類学|cultural anthropology=文化人類学|She majors in anthropology.|彼女は人類学を専攻している。
+sorrow|名|悲しみ|joys and sorrows=喜びと悲しみ|He felt deep sorrow at her death.|彼は彼女の死に深い悲しみを感じた。
+psychiatrist|名|精神科医|see a psychiatrist=精神科を受診する|The psychiatrist listened to him carefully.|精神科医は彼の話をじっくり聞いた。
+ward|名・動|病棟；（行政の）区；かわす|ward off 〜=〜を避ける|She works in the children's ward.|彼女は小児病棟で働いている。
+stall|名・動|売店；止まる|a market stall=市場の露店|Peace talks have stalled.|和平交渉は行き詰まっている。
+moisture|名|水分；湿気|absorb moisture=湿気を吸う|Plants take moisture from the soil.|植物は土から水分を取る。
+warrior|名|戦士|a brave warrior=勇敢な戦士|The warriors protected their village.|戦士たちは村を守った。
+astronomy|名|天文学|modern astronomy=近代天文学|Astronomy is the study of stars.|天文学は星の研究だ。
+tumor|名|腫瘍|brain tumor=脳腫瘍|The doctor removed the tumor.|医師は腫瘍を取り除いた。
+defect|名|欠陥|birth defect=先天性の異常;a design defect=設計上の欠陥|The car was recalled because of a defect.|その車は欠陥のため回収された。
+sanitation|名|公衆衛生；下水設備|poor sanitation=劣悪な衛生状態|Poor sanitation spreads disease.|衛生状態の悪さは病気を広める。
+longevity|名|長寿|the secret of longevity=長寿の秘訣|A good diet contributes to longevity.|よい食事は長寿につながる。
+masculine|形|男性的な|masculine traits=男性的な特徴|He has a deep, masculine voice.|彼は低く男性的な声をしている。
+coherent|形|首尾一貫した|a coherent argument=筋の通った議論|She gave a coherent explanation.|彼女は筋の通った説明をした。
+literal|形|文字どおりの|in the literal sense=文字どおりの意味で|The literal meaning is different from the real one.|文字どおりの意味は本当の意味と違う。
+antique|形・名|骨董の；骨董品|antique furniture=骨董家具|She collects antique clocks.|彼女は骨董の時計を集めている。
+eternal|形|永遠の|eternal life=永遠の命|They promised eternal love.|二人は永遠の愛を誓った。
+subordinate|形・名・動|下位の；部下；を従属させる|be subordinate to 〜=〜に従属している|He is kind to his subordinates.|彼は部下に親切だ。
+gloomy|形|薄暗い；憂うつな|a gloomy outlook=暗い見通し|The economic outlook is gloomy.|経済の見通しは暗い。
+thermal|形|熱の|thermal energy=熱エネルギー|The coat has good thermal protection.|そのコートは保温性が高い。
+apt|形|〜しがちな；適切な|be apt to do=〜しがちである|People are apt to forget their failures.|人は失敗を忘れがちだ。
+embody|動|を具体化する|embody the spirit of 〜=〜の精神を体現する|The statue embodies the idea of freedom.|その像は自由の理念を体現している。
+stack|名・動|積み重ね；を積み重ねる|a stack of 〜=〜の山;stack up=積み重なる|He stacked the chairs in the corner.|彼は隅にいすを積み重ねた。
+constrain|動|を制約する；を強いる|be constrained by 〜=〜に制約される|Our plan is constrained by the budget.|計画は予算に制約されている。
+tweet|動・名|さえずる；（SNSに）投稿する|post a tweet=ツイートを投稿する|A bird was tweeting outside the window.|窓の外で鳥がさえずっていた。
+sneeze|動・名|くしゃみをする；くしゃみ|not to be sneezed at=ばかにできない|Pepper makes me sneeze.|コショウでくしゃみが出る。
+overlap|動・名|重なる；重複|overlap with 〜=〜と重なる|Our interests overlap in many areas.|私たちの関心は多くの分野で重なる。
+suck|動|を吸う|suck up 〜=〜を吸い上げる|The baby sucked its thumb.|赤ちゃんは親指を吸っていた。
+mock|動・形|をあざける；模擬の|mock exam=模擬試験|They mocked his accent.|彼らは彼のなまりをからかった。
+stain|名・動|しみ；を汚す|remove a stain=しみを取る;stained glass=ステンドグラス|The wine left a stain on the carpet.|ワインがカーペットにしみを残した。
+shun|動|を避ける|shun publicity=人目を避ける|She shuns large crowds.|彼女は人混みを避ける。
+flush|動|顔を赤らめる；（トイレ）を流す|flush with anger=怒りで顔が赤くなる;flush the toilet=トイレを流す|His face flushed with anger.|彼の顔は怒りで赤くなった。
+impair|動|を損なう|impair one's health=健康を損なう|Lack of sleep impairs judgment.|睡眠不足は判断力を損なう。
+haunt|動|につきまとう；に出没する|be haunted by 〜=〜に悩まされる|The memory still haunts him.|その記憶は今も彼につきまとう。
+fetch|動|を取ってくる；で売れる|fetch a high price=高値で売れる|Could you fetch my glasses?|眼鏡を取ってきてくれる？
+tactics|名|戦術；策略|delaying tactics=引き延ばし戦術|The coach changed his tactics.|監督は戦術を変えた。
+prestige|名|名声；威信|social prestige=社会的名声|The university enjoys great prestige.|その大学は名声が高い。
+plague|名・動|疫病；を悩ます|be plagued by 〜=〜に悩まされる|The country is plagued by poverty.|その国は貧困に悩まされている。
+metabolism|名|新陳代謝；代謝|speed up one's metabolism=代謝を上げる|Exercise speeds up your metabolism.|運動は代謝を上げる。
+paralysis|名|まひ|partial paralysis=部分的なまひ|The accident caused paralysis in his legs.|事故で彼の脚はまひした。
+grid|名|格子；送電網|power grid=送電網|The streets are laid out in a grid.|通りは碁盤の目に配置されている。
+vendor|名|売り子；販売業者|street vendor=露天商|I bought fruit from a street vendor.|露天商から果物を買った。
+supervisor|名|監督者；上司|one's immediate supervisor=直属の上司|Report any problems to your supervisor.|問題は上司に報告しなさい。
+vessel|名|船；容器；血管|blood vessel=血管;fishing vessel=漁船|A blood vessel in his eye broke.|彼の目の血管が切れた。
+liver|名|肝臓|liver disease=肝臓病|Too much alcohol damages the liver.|酒の飲みすぎは肝臓を傷める。
+duration|名|持続期間|for the duration of 〜=〜の間ずっと|The duration of the course is six weeks.|講座の期間は6週間だ。
+certificate|名|証明書|birth certificate=出生証明書|She received a teaching certificate.|彼女は教員免許状を得た。
+geometry|名|幾何学|plane geometry=平面幾何学|Geometry deals with shapes and angles.|幾何学は形や角度を扱う。
+symmetry|名|左右対称；調和|in symmetry=対称をなして|The garden has perfect symmetry.|その庭は完全な左右対称だ。
+biography|名|伝記|a biography of 〜=〜の伝記|I read a biography of Lincoln.|リンカーンの伝記を読んだ。
+rhyme|名・動|韻；韻を踏む|without rhyme or reason=わけもなく;rhyme with 〜=〜と韻を踏む|"Cat" rhymes with "hat."|catはhatと韻を踏む。
+premium|名・形|保険料；割増金；高級な|at a premium=品薄で;put a premium on 〜=〜を重視する|Insurance premiums have gone up.|保険料が上がった。
+courtesy|名|礼儀正しさ；好意|by courtesy of 〜=〜の好意により|He treated everyone with courtesy.|彼は誰にも礼儀正しく接した。
+protocol|名|外交儀礼；議定書；手順|the Kyoto Protocol=京都議定書|Follow the safety protocol.|安全手順に従いなさい。
+specimen|名|標本；見本|a blood specimen=血液標本|They collected plant specimens.|彼らは植物標本を集めた。
+thesis|名|論文；主張|doctoral thesis=博士論文|She is writing her master's thesis.|彼女は修士論文を書いている。
+intrinsic|形|本質的な；内在する|intrinsic value=本質的価値;be intrinsic to 〜=〜に本来備わっている|Gold has intrinsic value.|金には本質的な価値がある。
+bankrupt|形|破産した|go bankrupt=破産する|The company went bankrupt last year.|その会社は昨年倒産した。
+stern|形|厳格な；険しい|a stern warning=厳しい警告|The teacher gave him a stern look.|先生は彼に険しい目を向けた。
+stubborn|形|頑固な|as stubborn as a mule=ひどく頑固な|He is too stubborn to apologize.|彼は頑固すぎて謝らない。
+maternal|形|母の；母方の|maternal love=母性愛;maternal grandmother=母方の祖母|She has strong maternal feelings.|彼女は母性が強い。
+ripe|形|熟した；機が熟した|the time is ripe for 〜=〜の機が熟している|These bananas are not ripe yet.|このバナナはまだ熟していない。
+stiff|形|堅い；こわばった|have stiff shoulders=肩がこっている;stiff competition=激しい競争|I have a stiff neck this morning.|今朝は首がこっている。
+acoustic|形|音響の；聴覚の|acoustic guitar=アコースティックギター|The hall has excellent acoustic quality.|そのホールは音響がすばらしい。
+approximate|形・動|おおよその；に近い|an approximate number=概数|What is the approximate cost?|おおよその費用はいくらですか。
+punctual|形|時間を守る|be punctual for 〜=〜の時間を守る|She is always punctual for meetings.|彼女はいつも会議の時間を守る。
+pervasive|形|広く行き渡った|a pervasive influence=広範な影響|Social media has a pervasive influence on teens.|SNSは10代に広く影響している。
+ubiquitous|形|至る所にある|become ubiquitous=至る所で見られるようになる|Smartphones are now ubiquitous.|スマートフォンは今や至る所にある。
+deduce|動|を推論する|deduce A from B=BからAを推論する|He deduced the answer from the clues.|彼は手がかりから答えを推論した。
+merge|動|合併する；融合する|merge with 〜=〜と合併する;merge into 〜=〜に溶け込む|The two banks merged last year.|その2行は昨年合併した。
+penetrate|動|を貫通する；に浸透する|penetrate into 〜=〜に入り込む|The rain penetrated his coat.|雨が彼のコートにしみ通った。
+cater|動|（要求に）応じる；料理を提供する|cater to 〜=〜の要求を満たす|The hotel caters to families.|そのホテルは家族連れ向けだ。
+assault|名・動|暴行；攻撃；を襲う|assault on 〜=〜への攻撃;sexual assault=性的暴行|He was arrested for assault.|彼は暴行で逮捕された。
+bleed|動|出血する|bleed to death=出血多量で死ぬ|My nose is bleeding.|鼻血が出ている。
+doom|名・動|（悪い）運命；を運命づける|be doomed to failure=失敗する運命にある|The plan was doomed to failure.|その計画は失敗する運命だった。
+mourn|動|を悼む|mourn for 〜=〜の死を悼む|The nation mourned the death of the king.|国民は王の死を悼んだ。
+nourish|動|に栄養を与える；を育む|nourish hope=希望を抱く|Milk nourishes a baby.|乳は赤ちゃんに栄養を与える。
+inject|動|を注射する；を注入する|inject A into B=BにAを注入する|The nurse injected the drug into his arm.|看護師は彼の腕に薬を注射した。
+swear|動|誓う；ののしる|swear at 〜=〜をののしる;swear to do=〜すると誓う|He swore to tell the truth.|彼は真実を話すと誓った。
+allocate|動|を割り当てる|allocate A to B=AをBに割り当てる|The city allocated money to schools.|市は学校に予算を割り当てた。
+offset|動|を相殺する|be offset by 〜=〜で相殺される|Higher sales offset the rising costs.|売上増が費用の上昇を相殺した。
+flap|動・名|羽ばたく；はためく；ふた|flap its wings=羽ばたく|The bird flapped its wings.|鳥は羽ばたいた。
+thrust|動・名|をぐいと押す；推力|thrust A into B=AをBに突っ込む;the main thrust=要点|He thrust the letter into his pocket.|彼は手紙をポケットに突っ込んだ。
+dispatch|動・名|を派遣する；発送|dispatch A to B=AをBに派遣する|A rescue team was dispatched to the island.|救助隊が島に派遣された。
+oppress|動|を抑圧する|the oppressed=虐げられた人々|The ruler oppressed the poor.|支配者は貧しい人々を抑圧した。
+expel|動|を追放する；を退学にする|be expelled from 〜=〜から追放される|He was expelled from school.|彼は退学になった。
+ascend|動|上る；に登る|ascend the throne=王位に就く|The balloon ascended into the sky.|気球は空に昇った。
+commence|動|始まる；を始める|commence doing=〜し始める|The ceremony will commence at noon.|式は正午に始まる。
+advent|名|出現；到来|with the advent of 〜=〜の出現に伴い|The advent of the internet changed our lives.|インターネットの出現は生活を変えた。
+reign|名・動|治世；君臨する|during the reign of 〜=〜の治世に;reign over 〜=〜を治める|The queen reigned for sixty years.|女王は60年間君臨した。
+diplomacy|名|外交|international diplomacy=国際外交|The crisis was solved through diplomacy.|危機は外交で解決された。
+plight|名|苦境|the plight of 〜=〜の苦境|The film shows the plight of refugees.|その映画は難民の苦境を描く。
+latitude|名|緯度；（行動の）自由|at a latitude of 〜=緯度〜に|The town lies at a high latitude.|その町は高緯度にある。
+eclipse|名・動|（日・月）食；をしのぐ|solar eclipse=日食;lunar eclipse=月食|A total solar eclipse occurred that day.|その日、皆既日食が起きた。
+basin|名|盆地；流域；洗面器|the Amazon basin=アマゾン川流域|Kyoto lies in a basin.|京都は盆地にある。
+archaeology|名|考古学|industrial archaeology=産業考古学|Archaeology tells us about ancient life.|考古学は古代の生活を教えてくれる。
+errand|名|使い走り|run an errand=お使いに行く|My mother sent me on an errand.|母は私をお使いに出した。
+rhetoric|名|修辞；美辞麗句|empty rhetoric=空虚な美辞麗句|His speech was full of empty rhetoric.|彼の演説は空虚な言葉だらけだった。
+verse|名|韻文；詩の一節|in verse=韻文で|The story is written in verse.|その物語は韻文で書かれている。
+complement|動・名|を補完する；補完するもの|complement each other=互いに補い合う|The sauce complements the fish.|そのソースは魚を引き立てる。
+mortgage|名・動|住宅ローン；抵当|take out a mortgage=住宅ローンを組む;pay off the mortgage=ローンを完済する|They took out a mortgage to buy a house.|彼らは家を買うためローンを組んだ。
+attorney|名|弁護士|district attorney=地方検事|She hired an attorney.|彼女は弁護士を雇った。
+outfit|名|服装一式；組織|a wedding outfit=結婚式の衣装|She bought a new outfit for the party.|彼女はパーティー用に服を新調した。
+synthesis|名|統合；合成|a synthesis of A and B=AとBの統合|His work is a synthesis of art and science.|彼の作品は芸術と科学の融合だ。
+thirst|名・動|のどの渇き；渇望|a thirst for knowledge=知識欲|She has a thirst for knowledge.|彼女は知識欲が旺盛だ。
+orphan|名|孤児|a war orphan=戦争孤児|The war left many orphans.|戦争は多くの孤児を残した。
+harassment|名|嫌がらせ|sexual harassment=性的嫌がらせ|The company has strict rules against harassment.|その会社には嫌がらせを禁じる厳しい規則がある。
+hay|名|干し草|hay fever=花粉症;make hay while the sun shines=好機を逃さない|The horses are eating hay.|馬が干し草を食べている。
+holistic|形|全体論的な；全体的な|a holistic approach=包括的な取り組み|The school takes a holistic approach to education.|その学校は教育に全人的に取り組む。
+liable|形|〜しがちな；法的責任のある|be liable to do=〜しがちである;be liable for 〜=〜に責任がある|You are liable for the damage.|損害の責任はあなたにある。
+earnest|形・名|真剣な；真剣さ|in earnest=本気で|He began to study in earnest.|彼は本気で勉強し始めた。
+intelligible|形|理解しやすい|be intelligible to 〜=〜に理解できる|His speech was barely intelligible.|彼の話はほとんど聞き取れなかった。
+abrupt|形|突然の；ぶっきらぼうな|come to an abrupt end=突然終わる|The meeting came to an abrupt end.|会議は突然終わった。
+furious|形|激怒した；猛烈な|be furious with 〜=〜に激怒している|She was furious with him for lying.|彼女はうそをついた彼に激怒した。
+eloquent|形|雄弁な|an eloquent speaker=雄弁な話し手|He made an eloquent speech.|彼は雄弁な演説をした。
+juvenile|形|少年の；若年の|juvenile crime=少年犯罪|Juvenile crime has decreased.|少年犯罪は減った。
+contagious|形|伝染性の|a contagious disease=伝染病|Her laughter is contagious.|彼女の笑いは人にうつる。
+dumb|形|ばかな；口のきけない|be struck dumb=あぜんとする|That was a dumb mistake.|あれはばかな間違いだった。
+monotonous|形|単調な|a monotonous job=単調な仕事|The work was monotonous.|その仕事は単調だった。
+perpetual|形|永続的な；絶え間ない|perpetual motion=永久運動|They live in perpetual fear.|彼らは絶え間ない恐怖の中で暮らしている。
+weary|形・動|疲れた；うんざりした|be weary of 〜=〜にうんざりしている|I am weary of his complaints.|彼の不平にはうんざりだ。
+mortal|形・名|死ぬ運命の；致命的な；人間|a mortal wound=致命傷|All human beings are mortal.|人は皆死ぬ運命にある。
+zealous|形|熱心な|a zealous supporter=熱心な支持者|He is zealous in his work.|彼は仕事に熱心だ。
+temperature|名|温度；体温|take one's temperature=体温を測る;room temperature=室温|The temperature dropped below zero.|気温が零度を下回った。
+clay|名|粘土|a clay pot=土器|The children made animals out of clay.|子どもたちは粘土で動物を作った。
+genetic|形|遺伝の；遺伝子の|genetic engineering=遺伝子工学|The disease has a genetic cause.|その病気には遺伝的な原因がある。
+blaze|名・動|炎；燃え立つ|a trail-blazing discovery=先駆的な発見|Firefighters fought the blaze for hours.|消防士は何時間も炎と闘った。
+donor|名|提供者；寄付者|blood donor=献血者;organ donor=臓器提供者|The hospital needs more blood donors.|病院はもっと献血者を必要としている。
+humorous|形|おかしい；ユーモアのある|a humorous story=こっけいな話|He told a humorous story.|彼はおかしな話をした。
+clog|動|を詰まらせる|be clogged with 〜=〜で詰まっている|Hair clogged the drain.|髪の毛が排水口を詰まらせた。
+dormitory|名|寮|a college dormitory=大学の寮|She lives in a dormitory.|彼女は寮に住んでいる。
+chore|名|雑用；家事|household chores=家事|We share the household chores.|私たちは家事を分担している。
+abortion|名|妊娠中絶|abortion law=中絶に関する法律|The country is divided over abortion.|その国は中絶をめぐり意見が割れている。
+perfume|名|香水；香り|wear perfume=香水をつける|She was wearing strong perfume.|彼女は強い香水をつけていた。
+craftsman|名|職人|a skilled craftsman=熟練した職人|The table was made by a skilled craftsman.|その机は熟練の職人が作った。
+ranch|名|大牧場|a cattle ranch=牛の牧場|He grew up on a cattle ranch.|彼は牛の牧場で育った。
+lessen|動|を減らす；減る|lessen the impact=影響を和らげる|The medicine lessened the pain.|薬は痛みを和らげた。
+scrub|動|をごしごし磨く|scrub A clean=Aをごしごし磨いてきれいにする|She scrubbed the floor.|彼女は床をごしごし磨いた。
+cruise|名・動|船旅；巡航する|go on a cruise=船旅に出る|They went on a cruise around the world.|彼らは世界一周の船旅に出た。
+symbolize|動|を象徴する|symbolize peace=平和を象徴する|The dove symbolizes peace.|ハトは平和を象徴する。
+germ|名|細菌；芽生え|kill germs=殺菌する|Soap kills germs.|石けんは細菌を殺す。
+holy|形|神聖な|holy place=聖地;the Holy Bible=聖書|The mountain is a holy place.|その山は聖地だ。
+clap|動|拍手する|clap one's hands=手をたたく|The audience clapped loudly.|観客は大きな拍手をした。
+sew|動|を縫う|sew on a button=ボタンを縫いつける|She sewed a button on my shirt.|彼女はシャツにボタンを縫いつけてくれた。
+sparkle|動・名|きらめく；輝き|sparkling water=炭酸水|Her eyes sparkled with joy.|彼女の目は喜びで輝いた。
+diameter|名|直径|in diameter=直径で|The circle is ten centimeters in diameter.|その円は直径10センチだ。
+amateur|名・形|素人；アマチュアの|an amateur player=アマチュア選手|He is an amateur photographer.|彼はアマチュア写真家だ。
+warfare|名|戦争；戦闘|nuclear warfare=核戦争|Drones have changed modern warfare.|ドローンは現代の戦争を変えた。
+murmur|動・名|つぶやく；つぶやき|without a murmur=文句一つ言わずに|She murmured something in her sleep.|彼女は寝言を何かつぶやいた。
+chuckle|動・名|くすくす笑う；含み笑い|chuckle to oneself=ひとりでくすくす笑う|He chuckled at the joke.|彼はその冗談にくすくす笑った。
+choke|動|窒息する；を詰まらせる|choke on 〜=〜をのどに詰まらせる|He choked on a piece of meat.|彼は肉をのどに詰まらせた。
+shiver|動・名|震える；身震い|shiver with cold=寒さで震える|She was shivering with cold.|彼女は寒さで震えていた。
+tremble|動|震える|tremble with fear=恐怖で震える|His hands trembled with fear.|彼の手は恐怖で震えた。
+shave|動|（ひげを）そる|shave off 〜=〜をそり落とす|He shaves every morning.|彼は毎朝ひげをそる。
+soybean|名|大豆|soybean paste=みそ|Tofu is made from soybeans.|豆腐は大豆から作られる。
+bud|名|芽；つぼみ|nip A in the bud=Aを芽のうちに摘む;taste bud=味蕾|The roses are in bud.|バラがつぼみをつけている。
+vegetation|名|植物；草木|dense vegetation=密生した草木|There is little vegetation in the desert.|砂漠には草木がほとんどない。
+knot|名・動|結び目；を結ぶ|tie the knot=結婚する;tie a knot=結び目を作る|He tied a knot in the rope.|彼はロープに結び目を作った。
+vapor|名|蒸気|water vapor=水蒸気|Clouds are made from water vapor.|雲は水蒸気からできる。
+thermometer|名|温度計；体温計|a digital thermometer=デジタル体温計|The thermometer reads 30 degrees.|温度計は30度を示している。
+applause|名|拍手|a round of applause=拍手喝采|The singer received loud applause.|歌手は大きな拍手を受けた。
+clumsy|形|不器用な|clumsy with 〜=〜の扱いが不器用な|He is clumsy with his hands.|彼は手先が不器用だ。
+nasty|形|不快な；意地の悪い|a nasty smell=不快なにおい|Don't be so nasty to her.|彼女にそんな意地悪をするな。
+naughty|形|いたずらな|a naughty boy=いたずらっ子|The naughty boy hid my shoes.|いたずらっ子が私の靴を隠した。
+decisive|形|決定的な；決断力のある|a decisive factor=決定的な要因|Money was the decisive factor.|お金が決定的な要因だった。
+hatch|動|ふ化する；をかえす|hatch an egg=卵をかえす|The eggs hatched this morning.|今朝卵がかえった。
+kneel|動|ひざまずく|kneel down=ひざまずく|He knelt down to pray.|彼はひざまずいて祈った。
+wither|動|しおれる|wither away=しぼんでなくなる|The flowers withered in the heat.|花は暑さでしおれた。
+slap|動・名|を平手で打つ；平手打ち|a slap in the face=侮辱|She slapped him on the cheek.|彼女は彼のほおをたたいた。
+extinguish|動|（火）を消す|extinguish a fire=火を消す|They extinguished the fire quickly.|彼らはすぐに火を消した。
+vein|名|静脈；気分|in the same vein=同じような調子で|Veins carry blood to the heart.|静脈は血液を心臓に運ぶ。
+pilgrim|名|巡礼者|the Pilgrim Fathers=（米国に渡った）清教徒団|Thousands of pilgrims visit the temple.|何千人もの巡礼者がその寺を訪れる。
+deed|名|行為；証書|a good deed=善行;in word and deed=言行ともに|He does a good deed every day.|彼は毎日よいことを1つする。
+mischief|名|いたずら；害|get into mischief=いたずらをする|The boys are always getting into mischief.|その少年たちはいつもいたずらばかりしている。
+haste|名|急ぐこと|in haste=急いで;Haste makes waste.=急いては事を仕損じる|He left home in haste.|彼は急いで家を出た。
+monarchy|名|君主制；君主国|constitutional monarchy=立憲君主制|Britain is a constitutional monarchy.|英国は立憲君主国だ。
+pardon|動・名|を許す；許し；恩赦|I beg your pardon?=もう一度言ってください|Please pardon my poor English.|つたない英語をお許しください。
+mercury|名|水銀；（M〜）水星|mercury poisoning=水銀中毒|The fish contained mercury.|その魚は水銀を含んでいた。
+fusion|名|融合|nuclear fusion=核融合|The food is a fusion of French and Japanese styles.|その料理は仏と和の融合だ。
+tender|形|柔らかい；優しい|tender meat=柔らかい肉;legal tender=法定通貨|The meat was very tender.|肉はとても柔らかかった。
+damp|形|湿った|damp weather=じめじめした天気|My clothes are still damp.|服がまだ湿っている。
+rotten|形|腐った；ひどい|a rotten apple=腐ったりんご|The box was full of rotten fruit.|箱は腐った果物でいっぱいだった。
+meditate|動|瞑想する；熟考する|meditate on 〜=〜について熟考する|She meditates for ten minutes every day.|彼女は毎日10分瞑想する。
+exclaim|動|叫ぶ|exclaim in surprise=驚いて叫ぶ|"How beautiful!" she exclaimed.|「なんて美しい」と彼女は叫んだ。
+lament|動・名|を嘆く；嘆き|lament over 〜=〜を嘆く|He lamented the loss of his youth.|彼は若さを失ったことを嘆いた。
+pant|動|息を切らす|pant for breath=息を切らす|The dog was panting in the heat.|犬は暑さであえいでいた。
+pierce|動|を突き通す|have one's ears pierced=耳にピアスの穴をあける|The arrow pierced his shoulder.|矢が彼の肩を貫いた。
+evaporate|動|蒸発する|evaporate into the air=蒸発して空気中に消える|Water evaporates when heated.|水は熱すると蒸発する。
+statesman|名|（立派な）政治家|an elder statesman=政界の長老|He was respected as a great statesman.|彼は偉大な政治家として尊敬された。
+senator|名|上院議員|a senator from Texas=テキサス州選出の上院議員|The senator voted against the bill.|その上院議員は法案に反対した。
+creed|名|信条|regardless of race or creed=人種や信条を問わず|People of every creed live here.|あらゆる信条の人がここに住む。
+vigor|名|活力|with vigor=精力的に|He still works with vigor.|彼は今も精力的に働く。
+scorn|名・動|軽蔑；を軽蔑する|with scorn=軽蔑して;pour scorn on 〜=〜をあざける|She scorned his offer.|彼女は彼の申し出を鼻であしらった。
+riot|名・動|暴動；暴動を起こす|run riot=暴れ回る;start a riot=暴動を起こす|The riot lasted three days.|暴動は3日続いた。
+ornament|名|装飾品|a Christmas ornament=クリスマスの飾り|Glass ornaments decorated the tree.|ガラスの飾りが木を彩っていた。
+apparatus|名|器具；装置|breathing apparatus=呼吸器具|The laboratory bought new apparatus.|研究所は新しい器具を買った。
+velocity|名|速度|at high velocity=高速で|The velocity of light is constant.|光の速度は一定だ。
+parasite|名|寄生生物|live as a parasite=寄生して暮らす|The parasite lives inside fish.|その寄生虫は魚の体内にすむ。
+token|名・形|しるし；代用硬貨；形ばかりの|as a token of 〜=〜のしるしとして;by the same token=同様に|Please accept this as a token of my thanks.|感謝のしるしにお受け取りください。
+solemn|形|厳粛な；まじめな|a solemn promise=固い約束|He made a solemn promise.|彼は固く約束した。
+slender|形|ほっそりした；わずかな|a slender figure=ほっそりした体つき|She has long, slender fingers.|彼女の指は長くほっそりしている。
+spacious|形|広々とした|a spacious room=広々とした部屋|They live in a spacious house.|彼らは広々とした家に住んでいる。

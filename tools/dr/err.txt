@@ -1,0 +1,66 @@
+{The number of} people {who works} {from home} has {increased rapidly}.|2|who work|在宅で働く人の数が急速に増えた。|先行詞は people（複数）なので動詞は work
+She {suggested} {to go} {to} the library {after school}.|2|going|彼女は放課後に図書館へ行こうと提案した。|suggest は動名詞を目的語にとる
+The report {was written} {by} three students, {each of them} was {from a different} country.|3|each of whom|その報告書は3人の学生が書いたが、それぞれ別の国の出身だった。|接続詞がないので関係代名詞でつなぐ
+He {is used to} {speak} in front {of} {large audiences}.|2|speaking|彼は大勢の聴衆の前で話すことに慣れている。|be used to の to は前置詞。後ろは動名詞
+{Despite} {it was} cold, they {kept} {swimming} in the lake.|1|Although|寒かったのに、彼らは湖で泳ぎ続けた。|後ろが主語＋動詞なので接続詞 although
+We {discussed about} the plan {for} two hours {but} {reached} no conclusion.|1|discussed|私たちは2時間その計画を話し合ったが、結論に達しなかった。|discuss は他動詞。about は不要
+The style of this building {is unique} {from} the region {and} {attracts} many visitors.|2|to|この建物の様式はその地域に特有で、多くの訪問客を引きつける。|be unique to 〜「〜に特有の」
+{Most of} the furniture in the room {were} {made of} wood {from} Canada.|2|was|部屋の家具のほとんどはカナダ産の木で作られていた。|furniture は不可算名詞なので単数扱い
+The {surprising} news {made} her {to cry} {in front of} her friends.|3|cry|その驚くべき知らせに、彼女は友人の前で泣いてしまった。|make A do（原形）
+{If I} {would have} more time, I {would} read {more} novels.|2|had|もっと時間があれば、もっと小説を読むのに。|仮定法過去の if 節は過去形
+The problem {is} {much more} {complicate} {than} we expected.|3|complicated|その問題は私たちの予想よりずっと複雑だ。|動詞 complicate ではなく形容詞 complicated
+Every {student} in the class {have} {to hand in} {the report} by Monday.|2|has|クラスの全員が月曜までにレポートを出さなければならない。|every＋単数名詞は単数扱い
+He {left} the room {without} {say} {a word}.|3|saying|彼はひと言も言わずに部屋を出た。|前置詞の後ろは動名詞
+The {injured} man {was took} {to} the {nearest} hospital.|2|was taken|けがをした男性は最寄りの病院へ運ばれた。|受け身は be＋過去分詞
+Neither the teacher {nor} the students {was} {aware of} {the change}.|2|were|先生も生徒たちもその変更に気づいていなかった。|neither A nor B は B に動詞を合わせる
+The company {is planning} {to rise} {the price} {of} its products.|2|to raise|その会社は製品の値上げを計画している。|raise は他動詞「上げる」、rise は自動詞「上がる」
+{It has been} three years {when} we {last} {met}.|2|since|最後に会ってから3年になる。|it has been 〜 since …
+She is {one of the} {most talented} {musician} {in} the country.|3|musicians|彼女は国で最も才能ある音楽家の1人だ。|one of the＋最上級＋複数名詞
+The lawyer {advised} him {do not} {sign} {the contract}.|2|not to|弁護士は彼に契約書に署名しないよう助言した。|advise A not to do
+{Because of} the train {was} late, I {missed} the first part {of} the lecture.|1|Because|電車が遅れたので、講義の最初を聞き逃した。|because of の後ろは名詞だけ
+The {information} {are} {available} {on} our website.|2|is|その情報は私たちのウェブサイトで見られます。|information は不可算名詞
+He {objected} {to be} {treated} {like} a child.|2|to being|彼は子ども扱いされることに反対した。|object to doing
+The book {that} I borrowed {it} {from} the library {is} very interesting.|2|（不要）|図書館で借りた本はとてもおもしろい。|関係代名詞 that が目的語なので it は不要
+The town {where} I visited {last summer} {is} famous {for} its glass.|1|which|去年の夏に訪れた町はガラスで有名だ。|visit は他動詞。目的語が欠けるので which / that
+She {has} {been working} here {since} {five years}.|3|for|彼女はここで5年働いている。|期間には for、起点には since
+{All of} the money {which} {were} {stolen} was found.|3|was|盗まれたお金はすべて見つかった。|money は不可算名詞
+The {excited} game {kept} the audience {on} {their} feet.|1|exciting|その白熱した試合に観客は立ちっぱなしだった。|物・事が興奮させる → exciting
+I {look forward} {to hear} {from} you {soon}.|2|to hearing|お返事をお待ちしています。|look forward to doing
+{Hard} had he {arrived} {when} the phone {rang}.|1|Hardly|彼が着くとすぐに電話が鳴った。|hardly A when B。hard は「熱心に」
+The new system {enables} users {find} {what} they need {quickly}.|2|to find|新しいシステムで利用者は必要なものを素早く見つけられる。|enable A to do
+The results of the experiment {was} {different} {from} {what} we had expected.|1|were|実験の結果は私たちの予想とは違った。|主語は results（複数）
+He {explained} {me} {the reason} {why} he was late.|2|to me|彼は遅れた理由を私に説明した。|explain A to B
+The government {should} {take} {measure} {to reduce} air pollution.|3|measures|政府は大気汚染を減らす対策を取るべきだ。|take measures で「対策を取る」
+Many old houses {were} {destroyed} {during} the fire {lasted} for two days.|4|lasting|2日間続いた火事で多くの古い家が壊れた。|動詞は were destroyed。fire を説明する現在分詞にする
+She {sat} on the bench {with} her eyes {closing}, {listening} to music.|3|closed|彼女は目を閉じてベンチに座り、音楽を聴いていた。|with A＋過去分詞。目は「閉じられる」
+{Seeing} from the plane, the island {looks} {like} {a} heart.|1|Seen|飛行機から見ると、その島はハートのように見える。|島は「見られる」側なので過去分詞
+The more you {practice}, {the} {good} your English {will become}.|3|better|練習すればするほど英語は上達する。|the＋比較級, the＋比較級
+{This} is the {same} watch {to} the one {I lost}.|3|as|これは私がなくしたのと同じ時計だ。|the same A as B
+He {insisted} {in} {paying} {for} the meal.|2|on|彼は食事代を払うと言い張った。|insist on doing
+My opinion {is} similar {with} {yours}, but {there are} some differences.|2|to|私の意見はあなたのと似ているが、違いもある。|be similar to 〜
+The price of gold {is} {depended} {on} world {demand}.|2|dependent|金の価格は世界の需要に左右される。|be dependent on / depends on
+Young people {are} {less} interested {on} politics {than} before.|3|in|若者は以前ほど政治に関心がない。|be interested in 〜
+The museum {is} {near to} the station, {so} you {don't need} a car.|2|near|美術館は駅の近くなので車は必要ない。|前置詞 near の後ろに to は不要
+{There are} {little} students {who} can answer {this question}.|2|few|この質問に答えられる学生はほとんどいない。|数えられる名詞には few
+{Unlike} his brother, he {is} {enough tall} {to reach} the shelf.|3|tall enough|兄と違い、彼は棚に手が届くほど背が高い。|形容詞＋enough to do
+The children {were} {let} {play} {outside} after lunch.|2|allowed to|子どもたちは昼食後に外で遊ぶことを許された。|let は受け身にしない。be allowed to do
+Not only {he forgot} the date, {but} he {also} lost {the ticket}.|1|did he forget|彼は日付を忘れただけでなく切符もなくした。|not only が文頭に来ると倒置
+I would {rather} {to stay} home {than} {go} out tonight.|2|stay|今夜は出かけるより家にいたい。|would rather＋原形
+The lecture {was} {so} difficult {which} few people {understood} it.|3|that|講義はとても難しく、理解した人はほとんどいなかった。|so 〜 that …
+{What} surprised us {most} {were} his {calm} attitude.|3|was|私たちを最も驚かせたのは彼の落ち着いた態度だった。|what 節の主語は単数扱い
+{Compare} {with} last year, sales {have fallen} {by} ten percent.|1|Compared|昨年と比べると売り上げは10％落ちた。|compared with 〜「〜と比べると」
+The {economy} growth of the country {has slowed} {since} {last} year.|1|economic|その国の経済成長は昨年から鈍っている。|名詞 growth を修飾する形容詞 economic
+Each country {has} {their} {own} laws {and} customs.|2|its|それぞれの国に独自の法律と慣習がある。|each country は単数なので its
+The population of Tokyo {is} {larger than} {New York} and is {still} growing.|3|that of New York|東京の人口はニューヨークの人口より多く、今も増えている。|比べるのは人口どうし。that of 〜
+He {regretted} {not} {have studied} {harder} at school.|3|having studied|彼は学校でもっと勉強しなかったことを後悔した。|regret doing。過去のことは having＋過去分詞
+The judge {asked} the man {what} {did he see} {that night}.|3|he saw|裁判官は男に、その夜何を見たのかと尋ねた。|間接疑問は主語＋動詞の語順
+Students are {required} {to submit} {their} essays {until} Friday.|4|by|学生は金曜までに作文を出さなければならない。|期限は by、継続は until
+The bridge {was} {built} {a century ago} is {still} in use.|1|（不要）|1世紀前に造られた橋は今も使われている。|built 以下が bridge を説明。was は不要
+This law {protects} workers {for} {being treated} {unfairly}.|2|from|この法律は労働者が不当に扱われるのを防ぐ。|protect A from B
+{Although} the medicine is {effective}, {but} it has {serious} side effects.|3|（不要）|その薬は効くが、深刻な副作用がある。|although と but は重ねない
+The police {is} {looking for} a man {who} {disappeared} last week.|1|are|警察は先週姿を消した男を捜している。|police は複数扱い
+The {damages} caused {by} the storm {was} greater {than} expected.|1|damage|嵐の被害は予想より大きかった。|「被害」の damage は不可算。damages は「損害賠償金」
+Children {should} {be teach} {to respect} {the feelings} of others.|2|be taught|子どもは他人の気持ちを尊重するよう教えられるべきだ。|受け身は過去分詞
+{As soon as} she {will arrive}, we {will start} {the meeting}.|2|arrives|彼女が着いたらすぐ会議を始めます。|時を表す節では未来も現在形
+The {reason} {for} he resigned {remains} {unknown}.|2|why|彼が辞任した理由はわからないままだ。|後ろが主語＋動詞なので why
+{Having} no money {with} him, he {had to} {walking} home.|4|walk|お金の持ち合わせがなく、彼は歩いて帰らなければならなかった。|have to＋原形

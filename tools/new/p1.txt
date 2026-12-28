@@ -1,0 +1,211 @@
+0|〜にもかかわらず|We went out in spite of the rain.|雨にもかかわらず私たちは出かけた。
+1|1人当たりの|Income per capita has doubled.|1人当たりの所得は2倍になった。
+2|自動販売機|The vending machine is out of order.|その自動販売機は故障中だ。
+3|〜によれば；〜に従って|According to the news, it will snow.|ニュースによれば雪が降るそうだ。
+4|〜を代表して；〜のために|She spoke on behalf of the students.|彼女は学生を代表して話した。
+5|（人）に〜について話す|He told me about his trip.|彼は旅行について話してくれた。
+6|（人）に…だと言う|She told me that she was tired.|彼女は疲れたと私に言った。
+7|〜を見る|Look at the picture on the wall.|壁の絵を見なさい。
+8|〜を聴く；〜に耳を傾ける|I listen to music every night.|私は毎晩音楽を聴く。
+9|（〜の）写真を撮る|He took a picture of the bridge.|彼は橋の写真を撮った。
+10|〜から便りがある|I haven't heard from her lately.|最近彼女から便りがない。
+11|〜と連絡を取る|I'll get in touch with you tomorrow.|明日あなたに連絡します。
+12|（〜に）参加する|Fifty people took part in the race.|50人がそのレースに参加した。
+13|〜に似ている；〜のように見える|You look like your mother.|君はお母さんに似ている。
+14|〜のように聞こえる|That sounds like a good idea.|それはよい考えのようだ。
+15|BのようなA|I like sports such as tennis.|私はテニスのようなスポーツが好きだ。
+16|…だと思う|I think that he is right.|彼は正しいと思う。
+17|〜について考える|Think about your future.|将来について考えなさい。
+18|〜について（ある程度）知っている|I know little about the law.|法律についてはほとんど知らない。
+19|まったくわからない|I have no idea where he is.|彼がどこにいるかまったくわからない。
+20|〜を思いつく|She came up with a great plan.|彼女はすばらしい計画を思いついた。
+21|…だと信じる|I believe that he is honest.|彼は正直だと信じている。
+22|〜の存在［価値］を信じる|Do you believe in ghosts?|幽霊を信じますか。
+23|きっと…だと思う|I am sure that she will come.|彼女はきっと来ると思う。
+24|…かどうか確かめる|See if the door is locked.|ドアに鍵がかかっているか確かめて。
+25|上がる；登る|Prices are going up.|物価が上がっている。
+26|〜へ行く|I go to the library on Sundays.|日曜日は図書館へ行く。
+27|〜に来る|Can you come to my house?|私の家に来られますか。
+28|寝る；床につく|I went to bed at eleven.|11時に寝た。
+29|学校に通う|He goes to school by bus.|彼はバスで通学している。
+30|仕事に行く|She goes to work at eight.|彼女は8時に仕事に行く。
+31|買い物に行く|Let's go shopping this afternoon.|今日の午後買い物に行こう。
+32|外出する|He went out without a coat.|彼はコートなしで外出した。
+33|外食する|We eat out once a week.|私たちは週に1度外食する。
+34|〜に着く|What time did you get to the station?|何時に駅に着いたの。
+35|〜に到着する|We arrived at the hotel at noon.|私たちは正午にホテルに着いた。
+36|（バス・電車など）に乗る|Get on the bus at the next stop.|次の停留所でバスに乗りなさい。
+37|（車など）に乗り込む；〜に入る|She got into the taxi.|彼女はタクシーに乗り込んだ。
+38|（〜まで）電車に乗る|I took the train to Kyoto.|京都まで電車に乗った。
+39|AをBへ連れて［持って］行く|I took my son to the zoo.|息子を動物園へ連れて行った。
+40|AをBへ連れて［持って］来る|Bring your friend to the party.|友達をパーティーに連れておいで。
+41|〜を車で迎えに行く；〜を拾い上げる|I'll pick you up at six.|6時に車で迎えに行くよ。
+42|〜を提出する|Hand your report in by Friday.|金曜までにレポートを提出しなさい。
+43|〜を配る|The teacher handed the papers out.|先生は用紙を配った。
+44|BからAを盗む|He stole money from the store.|彼は店から金を盗んだ。
+45|〜を探す|I'm looking for my keys.|鍵を探している。
+46|（単語など）を調べる|Look the word up in a dictionary.|その単語を辞書で調べなさい。
+47|〜がある；〜が起きる|There was a big fire last night.|昨夜大きな火事があった。
+48|現れる；姿を見せる|He didn't show up at the meeting.|彼は会議に現れなかった。
+49|（夢などが）実現する|Her dream finally came true.|彼女の夢はついに実現した。
+50|（戦争・火事などが）突然起こる|War broke out in 1939.|1939年に戦争が勃発した。
+51|事故にあう|He had an accident on the way home.|彼は帰宅途中に事故にあった。
+52|〜し続ける|Keep on trying until you succeed.|成功するまで挑戦し続けなさい。
+53|〜するのをやめる|He stopped smoking last year.|彼は去年たばこをやめた。
+54|〜をあきらめる；〜をやめる|Don't give your dream up.|夢をあきらめるな。
+55|（人）の家に泊まる|I stayed with my aunt in Osaka.|大阪のおばの家に泊まった。
+56|寝ないで起きている|She stayed up late to study.|彼女は勉強するため夜更かしした。
+57|風呂に入る|I take a bath before dinner.|夕食前に風呂に入る。
+58|朝食に〜を食べる|I had toast for breakfast.|朝食にトーストを食べた。
+59|（電気・水など）をつける|Turn the light on, please.|明かりをつけてください。
+60|〜を片づける|Put your toys away.|おもちゃを片づけなさい。
+61|〜を捨てる|Don't throw the box away.|その箱を捨てないで。
+62|〜を身につける|Put your coat on before going out.|出かける前にコートを着なさい。
+63|〜を脱ぐ|Take your shoes off here.|ここで靴を脱ぎなさい。
+64|服を着る|Get dressed quickly.|早く服を着なさい。
+65|〜をひっくり返す；〜をめくる|Turn over the card.|カードを裏返しなさい。
+66|（材料が見てわかる）〜でできている|This desk is made of wood.|この机は木でできている。
+67|〜を組み立てる；（考えなど）をまとめる|We put a new plan together.|私たちは新しい計画をまとめた。
+68|〜したい|I want to study abroad.|留学したい。
+69|〜したいのですが|I would like to order now.|注文したいのですが。
+70|〜したい気がする|I don't feel like eating.|食べる気がしない。
+71|楽しむ|We had fun at the beach.|私たちは海で楽しんだ。
+72|〜してうれしい|I'm glad to meet you.|お会いできてうれしいです。
+73|〜に興味がある|She is interested in history.|彼女は歴史に興味がある。
+74|〜を楽しみに待つ|I look forward to seeing you.|お会いするのを楽しみにしています。
+75|〜を（あざ）笑う|They laughed at his hat.|彼らは彼の帽子を笑った。
+76|（人）に〜するように言う|She told me to wait outside.|彼女は私に外で待つように言った。
+77|（人）に〜するように頼む|I asked him to help me.|私は彼に手伝ってくれるよう頼んだ。
+78|（人）に〜するように忠告する|The doctor advised me to rest.|医師は私に休むよう忠告した。
+79|〜に驚く|I was surprised at the price.|私はその値段に驚いた。
+80|〜を誇りに思う|I am proud of my team.|私はチームを誇りに思う。
+81|（〜と）結婚する|She got married to a doctor.|彼女は医師と結婚した。
+82|生まれる|I was born in Hokkaido.|私は北海道で生まれた。
+83|病気になる|He got sick during the trip.|彼は旅行中に病気になった。
+84|（病気が）よくなる|I hope you get well soon.|早くよくなりますように。
+85|健康を保つ|Eat vegetables to stay healthy.|健康でいるために野菜を食べなさい。
+86|風邪をひいている|I have a cold today.|今日は風邪をひいている。
+87|〜を育てる；（話題）を持ち出す|She brought up three children.|彼女は3人の子を育てた。
+88|〜の世話をする；〜を引き受ける|He takes care of his sick father.|彼は病気の父の世話をしている。
+89|〜と仲よくやっていく|She gets along with everyone.|彼女は誰とでも仲よくやっている。
+90|（〜と）友達になる|He made friends with his neighbor.|彼は隣人と友達になった。
+91|〜の友人；〜から来た友人|She is a friend from college.|彼女は大学の友人だ。
+92|別れる；ばらばらになる|They broke up last month.|二人は先月別れた。
+93|特売で；販売されて|These shoes are on sale.|この靴は特売中だ。
+94|〜に勤めている|He works for a bank.|彼は銀行に勤めている。
+95|仕事で|He went to Paris on business.|彼は仕事でパリに行った。
+96|学校へ行く途中で|I met Ken on my way to school.|学校へ行く途中でケンに会った。
+97|修学旅行で；遠足で|We went to Nara on a school trip.|私たちは修学旅行で奈良に行った。
+98|終わっている|The game is over.|試合は終わった。
+99|〜を終えている|Are you done with the book?|その本はもう読み終えましたか。
+100|〜できるようになる|She learned to swim last summer.|彼女は去年の夏に泳げるようになった。
+101|〜に慣れる|You'll soon get used to the cold.|すぐに寒さに慣れるよ。
+102|腐る；悪くなる|The milk went bad.|牛乳が腐った。
+103|うまくやる；成功する|She did well on the test.|彼女は試験でよくできた。
+104|故障する；取り乱す|My car broke down on the highway.|車が高速道路で故障した。
+105|〜が得意である|He is good at math.|彼は数学が得意だ。
+106|〜することができる|She is able to speak Chinese.|彼女は中国語が話せる。
+107|〜で疲れている|I am tired from the long walk.|長く歩いて疲れている。
+108|〜で覆われている|The hill is covered with snow.|丘は雪で覆われている。
+109|〜でいっぱいである|The box is full of old letters.|その箱は古い手紙でいっぱいだ。
+110|お互い（を・に）|They help each other.|彼らは互いに助け合う。
+111|AかBかどちらか|You can have either tea or coffee.|紅茶かコーヒーのどちらかを飲めます。
+112|AもBも〜ない|He speaks neither English nor French.|彼は英語もフランス語も話さない。
+113|AもBも両方とも|Both my father and mother work.|父も母も働いている。
+114|AではなくB|He is not a doctor but a nurse.|彼は医師ではなく看護師だ。
+115|AだけでなくBも|She is not only smart but also kind.|彼女は賢いだけでなく優しい。
+116|少なくとも|It will take at least two hours.|少なくとも2時間かかるだろう。
+117|同じ〜|We go to the same school.|私たちは同じ学校に通っている。
+118|〜と関係がある|The problem has a lot to do with money.|その問題は金と大いに関係がある。
+119|（前の名詞を受けて）〜のそれ|The climate is like that of Italy.|その気候はイタリアの気候に似ている。
+120|いくつかの〜|I have a few questions.|いくつか質問があります。
+121|少量の〜|Add a little salt.|塩を少し加えなさい。
+122|たくさんの〜|She has a lot of friends.|彼女には友達が多い。
+123|1つ［1枚・1切れ］の〜|Give me a piece of paper.|紙を1枚ください。
+124|2つの〜；2、3の〜|I'll be back in a couple of days.|2、3日で戻ります。
+125|何千もの〜|Thousands of people came.|何千もの人が来た。
+126|〜な時を過ごす|We had a good time at the party.|私たちはパーティーで楽しく過ごした。
+127|〜を延期する|They put the meeting off until Monday.|彼らは会議を月曜まで延期した。
+128|〜するつもりだ；〜しそうだ|I am going to visit Okinawa.|沖縄を訪れるつもりだ。
+129|〜を実行する|They carried the plan out.|彼らは計画を実行した。
+130|予定より遅れて|The work is behind schedule.|仕事は予定より遅れている。
+131|〜を待つ|I waited for the bus for an hour.|1時間バスを待った。
+132|（人）を待たせておく|I'm sorry to keep you waiting.|お待たせしてすみません。
+133|（〜に）間に合って|We were in time for the last train.|私たちは終電に間に合った。
+134|時間どおりに|The train arrived on time.|電車は時間どおりに着いた。
+135|すぐに|I'll call you right away.|すぐに電話します。
+136|すぐに；同時に|Come here at once.|すぐにここへ来なさい。
+137|最初は|At first, I didn't like him.|最初は彼が好きではなかった。
+138|初めて|I saw snow for the first time.|私は初めて雪を見た。
+139|最後には；結局|In the end, she agreed.|最後には彼女は同意した。
+140|ついに；とうとう|At last, the rain stopped.|ついに雨がやんだ。
+141|結局；何といっても|He didn't come after all.|結局彼は来なかった。
+142|〜へ行ったことがある|I have been to London twice.|ロンドンへ2度行ったことがある。
+143|午前9時に|The class starts at 9 a.m.|授業は午前9時に始まる。
+144|2月14日に|The exam is on February 14th.|試験は2月14日だ。
+145|週末に|I play tennis on weekends.|週末にテニスをする。
+146|毎日|She runs every day.|彼女は毎日走る。
+147|ある日；いつか|One day, he found an old map.|ある日、彼は古い地図を見つけた。
+148|このごろ|These days, few people write letters.|このごろ手紙を書く人は少ない。
+149|先日|I saw him the other day.|先日彼に会った。
+150|2020年に|The school was built in 2020.|その学校は2020年に建てられた。
+151|昨年|I visited Spain last year.|昨年スペインを訪れた。
+152|一日中|It rained all day.|一日中雨が降った。
+153|ずっと；はるばる|He came all the way from Brazil.|彼はブラジルからはるばる来た。
+154|以前は〜だった；よく〜したものだ|I used to live in Nagoya.|以前は名古屋に住んでいた。
+155|もう〜ない|I don't eat meat anymore.|もう肉は食べない。
+156|もはや〜ない|She no longer works here.|彼女はもうここで働いていない。
+157|家で；くつろいで|I stayed at home yesterday.|昨日は家にいた。
+158|AとBの間に|The shop is between the bank and the park.|その店は銀行と公園の間にある。
+159|〜の前に|A car stopped in front of the house.|車が家の前に止まった。
+160|〜の隣に；ほとんど|She sat next to me.|彼女は私の隣に座った。
+161|〜から遠く離れて|He lives far away from his parents.|彼は両親から遠く離れて住んでいる。
+162|〜の向かいに|The cafe is across from the station.|カフェは駅の向かいにある。
+163|〜中で；〜の至る所で|The song is popular all over the world.|その歌は世界中で人気がある。
+164|〜から外へ；〜がなくなって|He ran out of the room.|彼は部屋から走り出た。
+165|〜のために（原因）|The game was canceled because of the storm.|試合は嵐のため中止になった。
+166|〜のおかげで|Thanks to your help, I passed.|君の助けのおかげで合格した。
+167|〜の仕方|I know how to fix it.|その直し方を知っている。
+168|〜するために|He left early in order to catch the train.|彼は電車に乗るため早く出た。
+169|電車で|I go to work by train.|私は電車で通勤している。
+170|鉛筆で|Write your name with a pencil.|鉛筆で名前を書きなさい。
+171|YouTubeで|I watched the video on YouTube.|その動画をYouTubeで見た。
+172|英語で|She wrote the letter in English.|彼女はその手紙を英語で書いた。
+173|必ずしも〜とは限らない|The rich are not always happy.|金持ちが必ずしも幸せとは限らない。
+174|偶然に|I met him by chance at the station.|駅で偶然彼に会った。
+175|…と同じくらい〜|He is as tall as his father.|彼は父親と同じくらい背が高い。
+176|できるだけ〜|Run as fast as you can.|できるだけ速く走りなさい。
+177|まったく〜ない|I don't know him at all.|彼をまったく知らない。
+178|〜すぎて…できない|This tea is too hot for me to drink.|このお茶は熱すぎて飲めない。
+179|〜しなければならない|I have to finish this today.|これを今日終えなければならない。
+180|全力を尽くす|Just do your best.|とにかく全力を尽くしなさい。
+181|〜に反対である|Many people are opposed to the plan.|多くの人がその計画に反対だ。
+182|〜を当然のことと思う|Don't take your health for granted.|健康を当然と思うな。
+183|〜が好きである|She is fond of cats.|彼女はネコが好きだ。
+184|〜を取り除く；〜を処分する|We must get rid of this old sofa.|この古いソファを処分しなければ。
+185|〜を占める；〜を説明する|Women account for half of the staff.|女性が職員の半分を占める。
+186|AをBのことで非難する［訴える］|They accused him of lying.|彼らは彼がうそをついたと非難した。
+187|〜に基づいて行動する；〜に作用する|She acted on my advice.|彼女は私の忠告に従って行動した。
+188|〜を演じてみせる|The children acted out the story.|子どもたちはその物語を演じた。
+189|合計〜になる；結局〜になる|The costs add up to a million yen.|費用は合計100万円になる。
+190|〜を守る；〜に固執する|You must adhere to the rules.|規則を守らなければならない。
+191|（部屋など）に風を通す|Open the window and air out the room.|窓を開けて部屋の空気を入れ替えて。
+192|ほとんど；〜以外すべて|The work is all but finished.|仕事はほとんど終わった。
+193|〜を考慮に入れる；〜を見込む|Allow for traffic when you plan.|計画には渋滞を見込みなさい。
+194|〜の責任を負う|You must answer for your actions.|自分の行動の責任を負わねばならない。
+195|〜することを熱望する|He aspires to become a judge.|彼は裁判官になることを熱望している。
+196|AをBのせい［おかげ］と考える|She attributes her success to luck.|彼女は成功を幸運のおかげと考える。
+197|主張を引っ込める；引き下がる|He refused to back down.|彼は引き下がるのを拒んだ。
+198|後退する；手を引く|Back off and give me some space.|下がって場所を空けてくれ。
+199|〜を支持する；（データ）を控えにとる|Back up your files every week.|毎週ファイルのバックアップを取りなさい。
+200|〜を当てにする|You can't back on his support.|彼の支援は当てにできない。
+201|〜に専念している；〜を約束している|They are committed to peace.|彼らは平和に力を尽くしている。
+202|〜する運命である|She was destined to become a singer.|彼女は歌手になる運命だった。
+203|〜がない；〜を免除された|The food is free of chemicals.|その食品には化学物質が入っていない。
+204|〜で頭がいっぱいである|He is obsessed with his weight.|彼は体重のことで頭がいっぱいだ。
+205|〜を受けやすい；〜に従う必要がある|Prices are subject to change.|価格は変更されることがある。
+206|（ロケットなどが）発射される|The rocket blasted off at dawn.|ロケットは夜明けに発射された。
+207|爆発する；かっとなる|The factory blew up.|工場が爆発した。
+208|立ち直る|The economy bounced back quickly.|経済はすぐに立ち直った。
+209|枝分かれする；わきへそれる|A narrow road branches off here.|ここで細い道が分かれている。
+210|〜から離脱する；〜を断ち切る|He broke away from the party.|彼はその党から離脱した。

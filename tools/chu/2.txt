@@ -1,0 +1,167 @@
+common|g:have A in common「Aを共通に持つ」;m:common は「共通の」、the common people「一般の人々」
+likely|g:be likely to do。It is likely that 〜。人を主語にできる（possible は人を主語にできない）
+serious|m:「深刻な」と「真剣な」。be serious about A
+particular|g:be particular about A「Aの好みがうるさい」。in particular「特に」
+available|g:be available to 人 / for 目的;m:人が主語なら「手があいている」
+correct|m:動「訂正する」;d:collect「集める」
+familiar|g:人 be familiar with 物、物 be familiar to 人（前置詞で意味が逆になる）
+worth|g:be worth doing（受け身にしない）。worth は前置詞のように名詞をとる;f:worthy of A「Aに値する」、worthwhile「やりがいのある」
+involved|g:be involved in A「Aに関わっている」;m:名詞の後ろで the people involved「関係者」
+willing|g:be willing to do「〜してもかまわない」。積極的な気持ちは be eager to do;f:反対 unwilling
+capable|g:be capable of doing。be able to do と形が違う;f:名 capability
+independent|g:be independent of A（from も見る）。dependent は on
+former|m:the former「前者」⇔ the latter「後者」。形「元の」
+specific|g:be specific to A「Aに特有の」。to be specific「具体的に言うと」
+conscious|g:be conscious of A＝be aware of A;d:conscience「良心」、conscientious「良心的な」
+superior|g:be superior to A（than ではない）。inferior, senior, junior, prior も to
+fundamental|f:名 foundation「基礎」。動 found「設立する」
+reasonable|m:「道理にかなった」と「（値段が）手ごろな」
+alike|g:補語だけに使う。名詞の前には similar。「AもBも」alike（A and B alike）
+moral|d:moral「道徳の」、morale「士気」、mortal「死ぬ運命の」
+awake|g:名詞の前に置かない。alive, asleep, alone, afraid も同じ
+anxious|g:be anxious about A「心配して」、be anxious to do / for A「切望して」
+legal|f:反対 illegal。legally（副）。legislation「立法」、legitimate「合法の、正当な」
+curious|f:名 curiosity;g:be curious about A
+civil|m:「市民の」「民事の」。civil law「民法」⇔ criminal law「刑法」、civil war「内戦」
+recent|d:recently は過去・現在完了、lately は現在完了、these days は現在形で使う
+senior|g:be senior to A「Aより年上」（than ではない）
+nearly|d:nearly「もう少しで」、near「近い」。not nearly「決して〜ない」
+therefore|g:副詞なので文と文を直接つなげない。セミコロンかピリオドの後に置く
+exactly|g:not exactly「必ずしも〜ない」は部分否定
+contrary|g:contrary to A「Aに反して」、on the contrary「それどころか」、to the contrary「逆の」
+seldom|g:否定語。文頭に出ると倒置（Seldom have I 〜）。rarely も同じ
+thus|g:thus doing「こうして〜する」。文どうしを直接つなげない（副詞）
+unlike|d:unlike は前置詞「〜と違って」、dislike は動詞「嫌う」
+besides|d:besides「〜に加えて、そのうえ」、beside「〜の横に」
+beyond|m:「〜できないほど」beyond description「言い表せない」、beyond doubt「疑いなく」
+nor|g:neither A nor B。Nor＋倒置「〜もまた…ない」
+unless|g:unless の中は現在形で未来を表す。もともと否定なので not をつけない
+except|g:except for A は文頭でも使える。except that 〜「〜ということを除けば」
+ought|g:ought to do。否定は ought not to do
+in spite of|g:後ろは名詞・doing。主語＋動詞なら although / even though
+whether|g:whether A or B「AであろうとBであろうと」。前置詞の後ろや or not の前は if ではなく whether
+explain|g:explain B to A（explain A B は不可）。say, suggest も同じ
+accept|d:accept「受け入れる」、except「〜を除いて」。receive は「受け取る」だけ
+exist|f:名 existence、形 existing「現在ある」
+express|m:形「急行の」「明白な」;f:名 expression「表現、表情」
+add|g:add A to B。add to A「Aを増やす」
+avoid|g:avoid doing（to do は不可）。enjoy, finish, mind, deny, escape も doing
+marry|g:marry A（with は不要）。be married to A「Aと結婚している」
+protect|g:protect A from / against B
+affect|d:affect は動詞、effect は名詞。affect A（on は不要）;m:「（人を）感動させる」「（病気が）冒す」
+determine|g:be determined to do「決心している」;m:「（原因などを）突き止める、決定づける」
+contain|d:contain は容器・中身の全体、include は一部として含む
+discuss|g:discuss A（about は不要）。mention, approach, reach, enter, marry, attend も前置詞不要
+ignore|f:ignorant「無知な」、ignorance「無知」。意味が動詞とずれる
+exchange|g:exchange A for B。in exchange for A「Aと引き換えに」
+satisfy|f:satisfied「（人が）満足した」、satisfying「（物事が）満足を与える」、satisfactory「十分な」
+complain|g:complain about / of A;f:名 complaint（つづりに t）
+enable|g:enable A to do。無生物主語が多く、「〜のおかげで…できる」と訳す
+intend|g:intend to do;f:名 intention、形 intentional「意図的な」。had intended to do「〜するつもりだったが（しなかった）」
+differ|g:differ from A in B「BでAと異なる」;f:different from A、名 difference between A and B
+educate|f:educated「教養のある」、educational「教育的な」
+borrow|d:borrow「借りる」、lend「貸す」、rent「賃貸で借りる・貸す」、use「（その場で）借りる」
+promote|m:「昇進させる」be promoted to manager。「促進する」
+advise|g:advise A to do、advise that S (should) 原形。名詞 advice は不可算（a piece of advice）。つづりは s と c
+permit|g:permit A to do。let A do と区別;f:名 permission「許可」、permit「許可証」。過去形 permitted
+recommend|g:recommend doing、recommend that S (should) 原形
+apologize|g:apologize to 人 for 事
+inform|g:inform A of B、inform A that 〜;f:informed「情報に通じた」
+oppose|g:be opposed to A の to は前置詞（＋doing）。他動詞 oppose A。object to A と区別;f:opposite「反対の」、opponent「相手」
+trust|g:trust A with B「AにBを任せる」
+praise|g:praise A for B
+handle|m:「扱う、対処する」。車のハンドルは steering wheel
+propose|g:propose doing / to do、propose that S (should) 原形;f:proposal
+overcome|f:overcame-overcome。be overcome with grief「悲しみに打ちひしがれる」
+possess|f:名 possession。in possession of A「Aを所有して」、in the possession of A「Aに所有されて」
+resemble|g:resemble A（to は不要）。進行形・受け身にしない。＝take after A
+compete|g:compete with 人 for 物;f:competitive「競争の激しい」、competent「有能な」、competition
+react|g:react to A;f:名 reaction
+government|f:govern（動）、governor「知事」
+knowledge|g:不可算だが a knowledge of A「Aの知識」とは言う;f:knowledgeable about A
+population|g:多い・少ないは large / small（many は不可）。人口を尋ねるのは What is 〜? / How large
+purpose|g:on purpose「わざと」、for the purpose of A
+lack|g:動詞は lack A（of は不要）。名詞は a lack of A。be lacking in A
+environment|f:environmental「環境の」、environmentally friendly
+role|g:play a role in A＝play a part in A
+attitude|g:attitude toward A;d:altitude「高度」、aptitude「適性」
+research|g:不可算。do research on / into A
+advantage|g:take advantage of A「利用する、つけ込む」。have an advantage over A
+habit|g:be in the habit of doing
+distance|g:in the distance「遠くに」、at a distance「少し離れて」
+instance|g:for instance。in most instances
+experiment|f:experimental。d:experience「経験」
+loss|g:be at a loss「途方に暮れる」;f:lose-lost-lost。loose「緩い」は別の語
+statement|f:state（動）「述べる」
+function|m:動「機能する」。function as A
+policy|d:policy「政策」、politics「政治」、politician「政治家」
+contrast|g:in contrast to / with A、by contrast「対照的に」
+goods|g:常に複数扱い。a good とは数えない
+charity|f:charitable
+impression|g:make an impression on A。形 impressive「印象的な」、impressed「感動した」
+site|d:site「場所」、sight「光景」、cite「引用する」。発音は同じ
+violence|f:violent（形）。violate「違反する」は別の動詞
+equipment|g:不可算。a piece of equipment;f:equip A with B
+phenomenon|f:複数形 phenomena
+confidence|g:confidence in A;f:confident「自信がある」、confidential「秘密の」
+household|m:形「家庭の、よく知られた」a household name
+instruction|f:instructive「ためになる」。instructions「使用説明、指示」
+crisis|f:複数形 crises。形 critical「危機的な、批判的な」
+victim|g:fall victim to A
+crime|f:criminal（形・名「犯罪者」）。commit a crime「罪を犯す」
+evidence|g:不可算。a piece of evidence;f:evident「明らかな」。proof は決定的な証拠
+consequence|g:as a consequence、in consequence of A;f:consequent、consequently
+extent|g:to some extent、the extent to which 〜「〜する程度」
+general|g:in general、generally speaking;m:名「将軍、大将」
+similar|g:be similar to A（with ではない）
+complete|d:complete「完全な、仕上げる」、compete「競争する」
+aware|g:be aware of A / that 〜;f:名 awareness。反対 unaware
+essential|g:be essential to / for A。It is essential that S (should) 原形
+empty|m:動「空にする」;d:vacant「使われていない」
+potential|g:have the potential to do「〜する可能性がある」
+considerable|d:considerable「かなりの」⇔ considerate「思いやりのある」
+sensitive|d:sensitive to A「敏感な」、sensible「分別のある」、sensual「官能的な」
+accurate|f:名 accuracy。反対 inaccurate
+sufficient|g:sufficient for A / to do;f:反対 insufficient。動 suffice
+severe|f:名 severity。副 severely
+latest|d:latest「最新の」、last「最後の、この前の」、later「後で」、latter「後者の」
+strict|g:be strict with 人 / about 事。strictly speaking「厳密に言えば」
+probably|d:確実さは probably ＞ likely / maybe ＞ perhaps ＞ possibly
+hardly|g:否定語なので not と重ねない。hardly A when B「AするとすぐにB」。hard「熱心に」と区別
+nevertheless|g:副詞なので2文を直接つなげない。＝nonetheless
+moreover|g:「そのうえ」。同じ向きの情報を足す。＝furthermore, in addition
+relatively|f:relative「相対的な」→ relatively「比較的」
+despite|g:前置詞。despite of は誤り。despite the fact that 〜 なら文を続けられる
+proceed|g:proceed to do、proceed with A;d:precede「先行する」
+ensure|g:ensure that 〜。assure は人が目的語、insure は保険
+interpret|g:interpret A as B;f:名 interpretation「解釈」、interpreter「通訳者」
+cease|f:ceaseless「絶え間ない」;d:seize「つかむ」
+resist|g:resist doing。cannot resist doing「〜せずにいられない」;f:resistant to A
+accompany|g:他動詞。be accompanied by A「Aを伴う」（with は不要）
+commit|m:「（罪を）犯す」「委ねる」。be committed to doing「〜に全力を注ぐ」;f:commitment、committed と t を重ねる
+pursue|f:名 pursuit。in pursuit of A
+demonstrate|m:「デモをする」と「証明する、実演する」
+threaten|g:threaten to do;f:名 threat
+attach|g:attach A to B。be attached to A「Aに愛着がある」
+restrict|g:restrict A to B;f:名 restriction
+confront|g:be confronted with / by A「Aに直面する」＝be faced with
+arrest|g:arrest A for B。under arrest
+specialize|g:specialize in A＝major in A（学部生の専攻）
+found|d:found「設立する」（founded）⇔ find「見つける」（found）
+qualify|g:be qualified for A / to do;f:qualification「資格」。quality とは別
+accuse|g:accuse A of B。charge A with B、blame A for B と前置詞を区別;f:the accused「被告人」
+deprive|g:deprive A of B。rob / rid / cure / relieve / clear A of B も同じ形
+register|m:「登録する」のほか「（計器が）示す」「印象に残る」
+correspond|g:correspond to A「相当する」、with A「一致する、文通する」
+attribute|g:attribute A to B「AをBのせい・おかげと考える」＝ascribe A to B;m:名「特性」（アクセントは前）
+neglect|f:negligent「怠慢な」、negligible「取るに足りない」
+resolve|m:「解決する」「決心する」resolve to do;f:名 resolution「決議、決意」
+impose|g:impose A on B「A（税・義務）をBに課す」
+constitute|f:constitution「憲法、構成」。constitutional「憲法の」
+appoint|g:appoint A (as) B;f:名 appointment「任命、約束」
+imply|f:名 implication「含み、影響」;d:infer「推測する」は受け手、imply「ほのめかす」は話し手
+rob|g:rob A of B（A は人・場所）。steal B from A（B は物）
+split|f:split-split-split
+resort|g:resort to A の to は前置詞。as a last resort「最後の手段として」
+detect|f:detective「刑事」、detection
+interfere|g:interfere with A「妨げる」、in A「干渉する」

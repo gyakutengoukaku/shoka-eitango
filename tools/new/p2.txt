@@ -1,0 +1,225 @@
+211|〜を急にやめる；〜を折り取る|They broke off the talks.|彼らは交渉を打ち切った。
+212|〜を引き起こす|The internet brought about great changes.|インターネットは大きな変化をもたらした。
+213|〜を倒す；〜を下げる|The scandal brought down the government.|その醜聞が政府を倒した。
+214|（難しいこと）をやってのける|They brought off a surprise victory.|彼らは予想外の勝利をやってのけた。
+215|（病気など）を引き起こす|Stress can bring on a headache.|ストレスは頭痛を引き起こすことがある。
+216|（才能など）を引き出す；〜を出版する|The coach brought out the best in her.|コーチは彼女の最もよい所を引き出した。
+217|〜にばったり出会う|I bumped into an old friend.|旧友にばったり会った。
+218|燃え尽きる；疲れ果てる|He burned out after years of overwork.|彼は何年もの過労で燃え尽きた。
+219|〜によって（手段）|They communicated by means of signs.|彼らは身ぶりで意思を伝えた。
+220|〜を必要とする；〜を求める|This job calls for patience.|この仕事には忍耐が必要だ。
+221|〜を中止する|They called off the game.|彼らは試合を中止した。
+222|〜を訪問する；〜に求める|I called on my uncle yesterday.|昨日おじを訪ねた。
+223|〜を運び去る；（〜 be -ed）夢中になる|The flood carried away the bridge.|洪水が橋を押し流した。
+224|〜を成し遂げる|She carried through the reform.|彼女は改革を成し遂げた。
+225|〜の遅れを取り戻す|I need to catch up on my sleep.|睡眠不足を取り戻さなければ。
+226|〜に確認の印をつける|Check off each item on the list.|一覧の各項目に印をつけなさい。
+227|お金を出し合う；（話に）割り込む|We all chipped in to buy a gift.|皆でお金を出し合って贈り物を買った。
+228|〜の中をきれいにする|I cleaned out my closet.|クローゼットの中を片づけた。
+229|〜の中身を片づけて空にする|She cleared out her desk.|彼女は机の中を片づけた。
+230|〜を解決する；晴れ上がる|The sky cleared up in the afternoon.|午後には空が晴れ上がった。
+231|（包囲して）迫ってくる|The police closed in on the thief.|警察は泥棒に迫った。
+232|〜の後を追う；〜の後に来る|The dog came after me.|犬が私を追ってきた。
+233|（法廷など）で審議される；〜に優先する|The case came before the court.|その件は法廷で審理された。
+234|結局〜に行き着く|It all comes down to money.|結局はすべて金の問題だ。
+235|（病気）にかかる|She came down with the flu.|彼女はインフルエンザにかかった。
+236|（ある状態）になる；〜を相続する|The new law came into effect.|新しい法律が施行された。
+237|うまくいく；（ボタンなどが）取れる|The plan didn't come off.|計画はうまくいかなかった。
+238|切り抜ける；期待に応える|He came through the operation well.|彼は手術を無事乗り切った。
+239|（規則など）に従う|All drivers must comply with the law.|運転者は皆法律に従わねばならない。
+240|〜に貢献する；〜の一因となる|Smoking contributes to heart disease.|喫煙は心臓病の一因となる。
+241|〜にうまく対処する|She copes with stress by running.|彼女は走ってストレスに対処する。
+242|〜の価値がある|Experience counts for a lot.|経験は大いにものを言う。
+243|〜を頼りにする|You can count on me.|私を頼りにしていいよ。
+244|〜の代わりを務める；〜をかばう|I covered for her while she was sick.|彼女が病気の間、代わりを務めた。
+245|〜を隠す|They tried to cover up the truth.|彼らは真実を隠そうとした。
+246|大笑いする；神経が参る|We cracked up at his joke.|私たちは彼の冗談に大笑いした。
+247|〜を線を引いて消す|Cross out the wrong word.|間違った語を線で消しなさい。
+248|（〜を）削減する|The firm cut back on spending.|会社は支出を削減した。
+249|（〜の量を）減らす|You should cut down on sugar.|砂糖を減らすべきだ。
+250|（話などに）割り込む|He cut in while I was talking.|私が話している最中に彼が割り込んだ。
+251|〜を商う|The shop deals in used books.|その店は古本を扱っている。
+252|AからBを奪う|The war deprived them of their homes.|戦争は彼らから家を奪った。
+253|（音・勢いが）弱まる|The wind died down at night.|夜には風が弱まった。
+254|絶滅する；すたれる|Many languages are dying out.|多くの言語が消えつつある。
+255|〜を処分する|How do we dispose of nuclear waste?|核廃棄物をどう処分するか。
+256|〜を廃止する|The school did away with uniforms.|その学校は制服を廃止した。
+257|だらだら長引く|The meeting dragged on for hours.|会議は何時間もだらだら続いた。
+258|〜を長引かせる|Don't drag out the discussion.|議論を長引かせるな。
+259|（経験など）を利用する|She drew on her own experience.|彼女は自分の経験を生かした。
+260|（文書・計画）を作成する|The lawyer drew up a contract.|弁護士は契約書を作成した。
+261|（突飛な案）を考え出す|Who dreamed up this idea?|誰がこんな案を考え出したのか。
+262|〜を追い払う|The dog drove off the stranger.|犬は見知らぬ人を追い払った。
+263|（価格など）を押し上げる|Demand drove up the price of oil.|需要が石油価格を押し上げた。
+264|（〜に）後退する|He dropped back to third place.|彼は3位に後退した。
+265|（〜を）中途でやめる|She dropped out of college.|彼女は大学を中退した。
+266|〜に徐々に慣れる|Take time to ease into the new job.|時間をかけて新しい仕事に慣れなさい。
+267|〜を食べ尽くす；〜を使い果たす|Rent eats up half my salary.|家賃が給料の半分を食う。
+268|〜に乗り出す|He embarked on a new career.|彼は新しい仕事に乗り出した。
+269|AをBに慕わせる|Her kindness endeared her to everyone.|優しさで彼女は皆に慕われた。
+270|〜を均等にする|This goal evened up the score.|このゴールで同点になった。
+271|対決する|The two teams will face off tomorrow.|両チームは明日対決する。
+272|弱まる；離れ落ちる|His support gradually fell away.|彼への支持は次第に減った。
+273|（いざというとき）〜に頼る|I have some savings to fall back on.|いざというとき頼れる貯金がある。
+274|〜にほれ込む；（うまい話）にだまされる|Don't fall for his lies.|彼のうそにだまされるな。
+275|減少する；落ちる|Sales have fallen off this year.|今年は売上が落ちた。
+276|（責任などが）〜にかかる；（日が）〜に当たる|My birthday falls on a Sunday.|私の誕生日は日曜に当たる。
+277|（計画などが）失敗に終わる|The deal fell through.|取引はだめになった。
+278|（影響・分類）の下に入る|He fell under her influence.|彼は彼女の影響を受けた。
+279|〜に同情する|I really feel for the victims.|被害者に心から同情する。
+280|〜を理解する；〜を解き明かす|I can't figure out this problem.|この問題がわからない。
+281|（書類）に記入する|Please fill out this form.|この用紙に記入してください。
+282|〜を始動させる；〜を奮い立たせる|The speech fired up the crowd.|その演説は群衆を奮い立たせた。
+283|〜に収まる；〜に溶け込む|She fits into the team well.|彼女はチームによく溶け込んでいる。
+284|〜を修理する；〜を整える|They fixed up the old house.|彼らは古い家を修理した。
+285|〜にもかかわらず|For all his money, he isn't happy.|金があるのに彼は幸せではない。
+286|当分の間|Stay here for the time being.|当分ここにいなさい。
+287|（感情・飛行機など）を無理に抑える［降ろす］|He forced down his anger.|彼は怒りをぐっと抑えた。
+288|（時間・場所など）を空ける|The change will free up more time.|その変更で時間に余裕ができる。
+289|〜に難色を示す|Smoking is frowned upon here.|ここでは喫煙は嫌がられる。
+290|準備を整える|The town is gearing up for the festival.|町は祭りの準備を進めている。
+291|動き回る；〜を避ける|He gets around by bicycle.|彼は自転車で動き回る。
+292|〜する時間ができる|I finally got around to cleaning my room.|やっと部屋を掃除する時間ができた。
+293|〜をして罰を免れる|He got away with cheating.|彼は不正をしてとがめられなかった。
+294|何とかやっていく|We can get by on this income.|この収入で何とかやっていける。
+295|〜に本気で取りかかる|Let's get down to business.|本題に入ろう。
+296|〜に参加する；〜に加わる|Everyone wants to get in on the deal.|誰もがその取引に加わりたがる。
+297|〜を続ける；〜とうまくやる|Get on with your work.|仕事を続けなさい。
+298|〜をただであげる；（秘密）をもらす|He gave away all his books.|彼は本を全部ただであげた。
+299|屈する；降参する|She never gave in to pressure.|彼女は決して圧力に屈しなかった。
+300|（光・においなど）を発する|The flowers give off a sweet smell.|その花は甘い香りを放つ。
+301|AをBに引き渡す|He gave the business over to his son.|彼は事業を息子に譲った。
+302|〜を生じさせる|The rumor gave rise to panic.|そのうわさはパニックを生んだ。
+303|（約束）を破る|He went back on his word.|彼は約束を破った。
+304|〜を選ぶ；〜に当てはまる|I'll go for the fish.|私は魚にします。
+305|（成長して）〜が着られるようになる；〜に成長する|She will grow into the coat.|彼女は大きくなればそのコートを着られる。
+306|（人）の気に入るようになる|The song grew on me.|その歌がだんだん好きになった。
+307|（成長して）〜から脱する；〜が着られなくなる|He grew out of his bad habits.|彼は成長して悪い癖がなくなった。
+308|〜を（後世に）伝える|The story was handed down for generations.|その話は何世代も伝えられた。
+309|〜を渡す；〜を任せる|She handed off the project to me.|彼女はその企画を私に引き継いだ。
+310|（Bに）Aを配る|He handed out maps to the visitors.|彼は来訪者に地図を配った。
+311|（〜を）ぶらつく|Teenagers hang around the station.|10代の若者が駅をぶらついている。
+312|（電話を切らずに）待つ；しがみつく|Hang on a minute, please.|少しお待ちください。
+313|（電話）を切る；〜を掛ける|She hung up the phone.|彼女は電話を切った。
+314|〜を阻止する；出発する|They acted to head off a crisis.|彼らは危機を防ぐため動いた。
+315|出かける|We headed out early in the morning.|私たちは朝早く出かけた。
+316|〜を抑える；〜を隠しておく|She couldn't hold back her tears.|彼女は涙を抑えられなかった。
+317|〜を延期する；〜を寄せつけない|Let's hold off the decision until May.|決定を5月まで延ばそう。
+318|持ちこたえる；〜を差し出す|The soldiers held out for a month.|兵士たちは1か月持ちこたえた。
+319|〜を延期する；続演される|The movie was held over for a week.|その映画は1週間続映された。
+320|連続して|We won five games in a row.|私たちは5連勝した。
+321|〜に賛成して|Are you in favor of the plan?|計画に賛成ですか。
+322|〜に応えて|I'm writing in response to your letter.|お手紙にお答えして書いています。
+323|〜の観点から|Think in terms of quality, not price.|価格でなく質の観点で考えなさい。
+324|〜の場合には|In the event of fire, use the stairs.|火災の場合は階段を使いなさい。
+325|むだに|All our efforts were in vain.|努力はすべてむだだった。
+326|〜に飛びつく|She jumped at the chance.|彼女はその機会に飛びついた。
+327|〜の動きを追う；〜を把握する|I can't keep track of my spending.|自分の出費を把握できない。
+328|〜に遅れずについていく|I can't keep up with the class.|授業についていけない。
+329|（案など）をあれこれ検討する|We kicked around some ideas.|私たちは案をあれこれ検討した。
+330|効き始める；作動し始める|The medicine began to kick in.|薬が効き始めた。
+331|（Bで）Aを始める|They kicked off the event with a song.|彼らは歌で催しを始めた。
+332|Aを（Bから）追い出す|They kicked him out of the club.|彼らは彼をクラブから追い出した。
+333|〜を取り壊す；〜を倒す|They knocked down the old theater.|彼らは古い劇場を取り壊した。
+334|〜を激しく攻撃［非難］する|She laid into him for being late.|彼女は遅刻した彼を激しく責めた。
+335|〜を一時解雇する|The factory laid off 200 workers.|工場は200人を解雇した。
+336|（〜を）やめる；中断する|Let's start where we left off.|前にやめた所から始めよう。
+337|まして〜はない|I can't walk, let alone run.|走るどころか歩くこともできない。
+338|〜を失望させる|Don't let me down.|私をがっかりさせないで。
+339|（声など）を出す；〜を外へ出す|He let out a cry of pain.|彼は苦痛の叫びを上げた。
+340|（雨などが）弱まる；手を緩める|The rain never let up.|雨は一向に弱まらなかった。
+341|横ばいになる|Prices leveled off in the spring.|春に物価は横ばいになった。
+342|離陸する|The helicopter lifted off.|ヘリコプターは離陸した。
+343|（期待）に応える|He lived up to our expectations.|彼は私たちの期待に応えた。
+344|〜を固定する；〜を閉じ込める|Lock in the low interest rate now.|今のうちに低い金利を確定させなさい。
+345|〜を見下す|Don't look down on others.|人を見下すな。
+346|収支を合わせる；何とか暮らす|They work hard to make ends meet.|彼らは家計をやりくりするため懸命に働く。
+347|〜で間に合わせる|We made do with what we had.|私たちはある物で間に合わせた。
+348|間に合う；成功する|Hurry, or you won't make it.|急がないと間に合わないよ。
+349|〜を理解する；〜を見分ける|I can't make out his handwriting.|彼の字が判読できない。
+350|〜を作り変える；〜を譲渡する|They made over the old kitchen.|彼らは古い台所を改装した。
+351|〜を値下げする；〜を書き留める|All shoes are marked down.|靴はすべて値下げされている。
+352|〜を区画する|They marked out a tennis court.|彼らはテニスコートの線を引いた。
+353|（好機）を逃す|Don't miss out on this chance.|この機会を逃すな。
+354|（範囲）を絞り込む|We narrowed down the list to three.|私たちは候補を3つに絞った。
+355|〜の基準で|He works on a part-time basis.|彼は非常勤で働いている。
+356|Aを代表して；Aのために|I thank you on behalf of my family.|家族を代表してお礼申し上げます。
+357|それどころか|On the contrary, I love it.|それどころか大好きだ。
+358|その場で；即座に|He was hired on the spot.|彼はその場で採用された。
+359|〜の寸前で|She was on the verge of tears.|彼女は泣き出す寸前だった。
+360|峠を越えて|The patient is over the hump.|患者は峠を越えた。
+361|〜のために（原因）|The train was late owing to heavy snow.|大雪のため電車は遅れた。
+362|荷造りする；（仕事）を切り上げる|We packed up and went home.|私たちは荷物をまとめて帰った。
+363|〜として通用する|He could pass for a student.|彼は学生と言っても通る。
+364|Aを（Bだと）偽る|He passed off the copy as a real Picasso.|彼は模写を本物のピカソだと偽った。
+365|Aを（Bに）伝える；譲る|Please pass this message on to him.|この伝言を彼に伝えてください。
+366|気絶する|She passed out in the heat.|彼女は暑さで気を失った。
+367|〜を完済する；うまくいく|I finally paid off my loan.|やっとローンを完済した。
+368|〜を段階的に廃止する|They will phase out plastic bags.|レジ袋は段階的に廃止される。
+369|〜を念入りに調べて選ぶ|Shoppers picked over the vegetables.|客は野菜を念入りに選んだ。
+370|〜の中をくまなく探す|He picked through the trash for the ring.|彼は指輪を探してごみをあさった。
+371|（仕事などが）たまる|Work piled up while I was away.|留守の間に仕事がたまった。
+372|〜を押さえつける；〜を突き止める|We can't pin down the cause.|原因を特定できない。
+373|〜を軽く見せる|The minister played down the problem.|大臣は問題を軽く見せた。
+374|（事態が）展開する|Let's see how things play out.|事態がどうなるか見てみよう。
+375|〜を強調する|The ad plays up the car's safety.|その広告は車の安全性を強調している。
+376|〜を指し示す|All the evidence points to him.|証拠はすべて彼を指している。
+377|後退する；手を引く|The army pulled back from the city.|軍は街から後退した。
+378|（客など）を引きつける；（車が）止まる|The show pulled in a large audience.|そのショーは多くの観客を集めた。
+379|（難しいこと）をやってのける|They pulled off a great victory.|彼らは大勝利をやってのけた。
+380|（病気・苦境）を切り抜ける|The doctors think he'll pull through.|医師は彼が助かると考えている。
+381|〜を強く求める|Workers are pushing for higher pay.|労働者は賃上げを強く求めている。
+382|（議案など）を押し通す|They pushed through the new law.|彼らは新法を押し通した。
+383|（頭金）を払う；〜を書き留める；〜をけなす|She put down ten percent on the house.|彼女は家の頭金を1割払った。
+384|（案など）を出す；（力）を発揮する|He put forth a new theory.|彼は新しい説を出した。
+385|（お金など）を〜に充てる|I put the money toward a new bike.|そのお金を新しい自転車に充てた。
+386|〜を取りつける；（時間・労力）をつぎ込む|She put in long hours at work.|彼女は仕事に長時間を費やした。
+387|Aの電話を（Bに）つなぐ|Please put me through to Mr. Lee.|リーさんにつないでください。
+388|〜を読み上げる|He read off the names on the list.|彼は名簿の名前を読み上げた。
+389|〜するのを控える|Please refrain from smoking here.|ここでの喫煙はご遠慮ください。
+390|〜にかかわらず|Anyone can join regardless of age.|年齢にかかわらず誰でも参加できる。
+391|どっと入ってくる|Money started to roll in.|お金がどんどん入り始めた。
+392|〜を巻く；〜をまくり上げる|He rolled up his sleeves.|彼は袖をまくり上げた。
+393|〜を締めくくる|We rounded off the meal with coffee.|食事をコーヒーで締めくくった。
+394|〜を集める；〜を検挙する|Police rounded up the gang.|警察は一味を検挙した。
+395|〜を除外する|We can't rule out that possibility.|その可能性は除外できない。
+396|〜に不利になる|Luck was running against us.|運は私たちに味方しなかった。
+397|（車が）〜をひく；〜をけなす；（電池が）切れる|The battery has run down.|電池が切れた。
+398|〜にざっと目を通す|Let's run through the plan again.|計画をもう一度ざっと見よう。
+399|〜をすくい上げる|She scooped up the child in her arms.|彼女は子どもを両腕で抱き上げた。
+400|〜を線で消す；何とか（生計）を立てる|He scratched out the last line.|彼は最後の行を消した。
+401|〜を手配する；〜を検討する|I'll see about the tickets.|切符は私が手配します。
+402|Aを見送る|We saw him off at the airport.|私たちは空港で彼を見送った。
+403|〜を見抜く|She saw through his lie.|彼女は彼のうそを見抜いた。
+404|売り切れる；（信条を捨てて）裏切る|The tickets sold out in an hour.|切符は1時間で売り切れた。
+405|〜を呼びにやる|They sent for a doctor.|彼らは医師を呼んだ。
+406|（食べ物）の出前を頼む|Let's send out for pizza.|ピザの出前を頼もう。
+407|〜を取っておく；〜をわきに置く|Set aside some money each month.|毎月いくらかお金を取っておきなさい。
+408|〜を書き留める；〜を下に置く|He set down his ideas on paper.|彼は考えを紙に書き留めた。
+409|（好ましくないことが）始まる|Winter has set in.|冬が始まった。
+410|出発する；〜を引き起こす|They set off at dawn.|彼らは夜明けに出発した。
+411|〜し始める；〜することを目指す|She set out to change the law.|彼女は法律を変えようと動き出した。
+412|〜を設立する；〜を準備する|He set up his own company.|彼は自分の会社を設立した。
+413|落ち着く；定住する|They settled down in Kobe.|彼らは神戸に落ち着いた。
+414|（〜と）精算する|I settled up with the hotel.|ホテルの支払いを済ませた。
+415|〜を動揺させる；〜を刷新する|The new boss shook up the company.|新しい上司が会社を刷新した。
+416|（〜を）見せびらかす|He likes to show off his car.|彼は車を見せびらかすのが好きだ。
+417|〜に申し込む|I signed up for a cooking class.|料理教室に申し込んだ。
+418|〜を選び出す|She was singled out for praise.|彼女だけが特に褒められた。
+419|十分に理解される；しみ込む|It took time for the news to sink in.|その知らせを実感するのに時間がかかった。
+420|くつろいで座る；傍観する|Sit back and enjoy the show.|ゆったり座ってショーを楽しんで。
+421|傍観する|We can't sit by and do nothing.|何もせず傍観することはできない。
+422|代理を務める；参観する|Can I sit in on your class?|授業を参観してもいいですか。
+423|〜にざっと目を通す|I skimmed over the report.|報告書にざっと目を通した。
+424|（時が）いつの間にか過ぎる|The years slipped by.|年月はいつの間にか過ぎた。
+425|（問題など）を丸く収める|She smoothed over the quarrel.|彼女はけんかを丸く収めた。
+426|〜を代弁する|I can't speak for everyone.|皆を代弁することはできない。
+427|別れる；分かれる|Let's split up into two groups.|2つのグループに分かれよう。
+428|〜から生じる|His fear springs from ignorance.|彼の恐れは無知から生じている。
+429|急に現れる|New shops are springing up everywhere.|新しい店が至る所にできている。
+430|辞任する；身を引く|The mayor decided to stand down.|市長は辞任を決めた。
+431|〜を表す；〜を支持する|UN stands for United Nations.|UNは国際連合の略だ。
+432|〜に立ち向かう；〜に耐える|She stood up to the bully.|彼女はいじめっ子に立ち向かった。
+433|〜を控える；〜に近づかない|Stay off alcohol for a week.|1週間お酒を控えなさい。
+434|辞任する|The president stepped down in March.|社長は3月に辞任した。
+435|その辺で待つ|Stick around; he'll be back soon.|待っていて。彼はすぐ戻るよ。

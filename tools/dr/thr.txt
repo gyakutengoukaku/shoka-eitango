@@ -1,0 +1,12 @@
+allow,opinion,different|自分と違う意見を持つ人の話を聞くことの大切さについて|Listening to people with different views allows us to see that our own opinion is not the only one.|allow A to do／opinion は可算名詞
+habit,health,before|夜にスマートフォンを使う習慣について|The habit of using a smartphone before going to bed is bad for your health.|habit of doing／before doing
+necessary,protect,future|環境を守ることについて|It is necessary for us to protect the environment for the future of our children.|it is necessary for A to do
+experience,learn,mistake|失敗から学ぶことについて|I learned from experience that a mistake can be a good teacher.|learn from experience／learn that 〜
+law,society,without|法律の役割について|Without law, it would be impossible to keep our society safe.|without 〜, 仮定法 would
+decide,reason,change|考えを変えたことについて|The reason why I decided to go abroad was that I wanted to change myself.|the reason why 〜 is that …
+difficult,language,practice|外国語の学習について|It is difficult to master a foreign language without daily practice.|it is difficult to do／without
+information,trust,easy|インターネットの情報について|It is easy to find information on the Internet, but we should not trust all of it.|information は不可算 → it で受ける
+effort,succeed,never|努力について|You will never succeed unless you make an effort.|make an effort／unless
+public,quiet,should|公共の場でのふるまいについて|You should be quiet when you are in public places such as libraries and trains.|in public places／such as
+opportunity,travel,culture|旅行の価値について|To travel abroad is a good opportunity to learn about another culture.|opportunity to do
+government,support,poor|政府の役割について|The government should give more support to poor families.|give support to 〜

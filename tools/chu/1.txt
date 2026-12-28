@@ -1,0 +1,180 @@
+follow|m:it follows that 〜「（論理的に）〜ということになる」;f:be followed by A「後ろにAが続く」。受け身では順番が逆になる
+consider|g:consider doing（to do は不可）。consider A (to be) B;f:considerable「かなりの」と considerate「思いやりのある」;m:considering 〜「〜を考慮すると」は前置詞
+increase|g:increase in A「Aの増加」。増えた差は by、到達点は to（increase by 10% / to 50）
+expect|g:expect A to do「Aが〜すると思う」;f:形 unexpected「思いがけない」。比較級＋than expected「予想より〜」
+decide|g:decide to do（doing は不可）;f:decision（名）は make a decision の形。形 decisive「決定的な」
+develop|m:develop a disease「病気にかかる」;f:developing「発展途上の」と developed「発展した」
+provide|g:provide A with B＝provide B for A;m:provided (that) 〜「もし〜なら」は接続詞
+continue|g:continue to do / doing どちらも可;f:形 continuous「途切れない」と continual「くり返し起こる」
+include|m:including A「Aを含めて」は前置詞のように使う
+remain|g:remain＋形容詞「〜のままである」。受け身にしない;m:名 remains「遺跡、残り」
+reach|g:他動詞なので reach the station（to は不要）。arrive at と区別
+allow|g:allow A to do。受け身は be allowed to do;m:allow for A「Aを考慮に入れる」
+force|g:force A to do / be forced to do「〜せざるを得ない」;m:in force「（法律が）有効で」
+offer|g:offer to do「〜しようと申し出る」。offer A B
+realize|m:「気づく」のほかに「（夢を）実現する」
+suggest|g:suggest that S (should) 原形。「提案する」のとき suggest doing、to do は不可;m:証拠などが主語なら「〜を示唆する」。このとき that 節は普通の時制
+require|g:require that S (should) 原形。require A to do;f:be required to do「〜しなければならない」
+worry|g:worry about A。人が主語の状態は be worried about
+wonder|g:wonder if / whether / wh-「〜だろうかと思う」;m:no wonder 〜「〜なのも当然だ」
+cost|g:It costs (A) 金額 to do。過去形も cost。受け身にしない;m:at the cost of A「Aを犠牲にして」
+tend|g:tend to do;f:名 tendency。have a tendency to do
+depend|g:depend on＋名詞 / wh- 節。現在進行形にしない;f:形 dependent on（〜に頼る）、independent of（〜から独立した）。前置詞が違う
+share|m:名「分け前、株、市場占有率」
+demand|g:demand that S (should) 原形。demand A to do とは言わない;m:in demand「需要がある」
+support|m:「（家族を）養う」「（主張を）裏づける」
+hire|d:hire は一時的に雇う、借りる。employ は継続して雇う
+regard|g:regard A as B（as を忘れない）;m:with regard to A「Aに関して」、regards「よろしくという挨拶」
+base|g:be based on A「Aに基づく」。文頭の分詞構文 Based on 〜
+improve|g:自動詞でも使う。improve in A「Aの点でよくなる」、improve on A「Aをさらによくする」
+recognize|m:「見て（だれか）わかる」と「事実だと認める」。realize は「気づく」
+notice|g:notice A do / doing「Aが〜する／しているのに気づく」;m:名「通知」at short notice「急に」
+suppose|g:be supposed to do「〜することになっている」;m:Suppose (that) 〜 は「もし〜なら」の接続詞
+raise|d:raise（raised）は他動詞「上げる」。rise（rose, risen）は自動詞「上がる」。arise は「生じる」;m:「（お金を）集める」「（子を）育てる」「（問題を）提起する」
+prefer|g:prefer A to B（than ではない）。prefer to do rather than do;f:形 preferable to（than ではない）
+suffer|g:suffer from A（病気、不足など）。suffer A（損害、敗北など）
+describe|g:describe A as B。describe about とは言わない
+prevent|g:prevent A from doing。keep / stop A from doing も同じ形
+reduce|g:reduce A by 10%「10％減らす」、to 10「10まで減らす」;f:名 reduction in A「Aの減少」
+mistake|g:mistake A for B「AをBと間違える」。過去形 mistook、過去分詞 mistaken;f:be mistaken「（人が）間違っている」
+prepare|g:prepare for A「Aに備える」、prepare A「Aを準備する」;f:名 preparation
+encourage|g:encourage A to do。反対は discourage A from doing（形が違う）
+prove|g:prove (to be) C「Cだとわかる」＝turn out to be C;f:名 proof。形 proven
+treat|m:「治療する」「おごる」。treat A as B「扱う」;f:名 treatment「治療、扱い」、treaty「条約」は別の語
+establish|m:「設立する」のほか「（事実を）立証する」
+relate|g:be related to A。relate A to B;f:relation / relationship / relative（形「相対的な」、名「親戚」）
+compare|g:compare A with B。文頭は Compared with A（Comparing ではない）;f:形 comparable to A「Aに匹敵する」
+spread|f:spread-spread-spread（形が変わらない）;g:自動詞「広がる」にも他動詞「広げる」にも使う
+refer|g:refer to A「言及する、参照する」。受け身は be referred to as B「Bと呼ばれる」。to を落とさない;f:referred と r を重ねる。名 reference
+supply|g:supply A with B＝supply B to A;f:名 supplies「必需品」
+gain|m:「（時計が）進む」「体重が増える（gain weight）」
+apply|g:apply to A「当てはまる」、apply for A「申し込む」、apply A to B「AをBに応用する」;f:名 application「申込、応用」、applicant「応募者」。形 applicable
+seek|f:sought（過去・過去分詞）;g:seek to do「〜しようとする」。seek for とはあまり言わない
+search|g:search A for B「Bを求めてA（場所）を探す」。search for B「Bを探す」
+claim|m:「主張する」。日本語の「クレーム（苦情）」は complaint。「（命を）奪う」の意味もある
+draw|m:「（注意・結論を）引き出す」draw a conclusion、draw attention;f:drew-drawn。名 drawback は「欠点」
+refuse|g:refuse to do（doing は不可）;f:名 refusal。名詞の refuse は「ごみ」
+respond|g:respond to A;f:名 response。形 responsive「反応がよい」。responsible とは別
+judge|g:judging from A「Aから判断すると」（judged ではない）;f:名 judgment「判断、判決」
+approach|g:他動詞なので approach A（to は不要）。名詞は an approach to A;m:「（問題への）取り組み方」
+admit|g:admit doing「〜したと認める」、be admitted to A「Aに入ることを認められる」;f:名 admission「入場、入学」、admittance。過去形 admitted
+reflect|m:reflect on A「Aをよく考える」、be reflected in A「Aに表れる」
+perform|m:「演じる」のほか「（仕事を）行う」「（機械が）動く」
+survive|g:他動詞「〜を生き延びる」survive the accident;m:「（人）より長生きする」
+represent|m:「代表する」「表す」;f:名・形 representative「代表者、代表的な」
+argue|g:argue that 〜「〜と主張する」、argue with A about B「BについてAと言い争う」
+grant|m:take A for granted「Aを当然と思う」、granted (that) 〜「〜だとしても」;d:grant「（正式に）与える」、名「助成金」
+belong|g:belong to A。進行形・受け身にしない
+acquire|f:名 acquisition「獲得、習得」。acquired は「後天的な」
+reply|g:reply to A。answer A は to 不要
+replace|g:replace A with B「AをBに取り替える」。A replaces B「AがBに取って代わる」＝take the place of
+surround|g:be surrounded by / with A;f:名 surroundings「環境」（複数形）
+suit|d:suit は色・都合が「合う」、fit は大きさが「合う」、match は物どうしが「合う」
+estimate|g:be estimated to do;m:名「見積もり」。形容詞的に an estimated 500 people「推定500人」
+aim|g:aim to do / aim at doing。be aimed at A「Aに向けられている」
+earn|m:「稼ぐ」だけでなく「（信頼・評判を）得る」;d:learn とつづりが似ている
+decline|g:decline to do「丁寧に断る」;m:自動詞「減る、衰える」
+afford|g:cannot afford to do / A「〜する余裕がない」。普通 can とともに使う
+confuse|f:confusing「（物が）わかりにくい」、confused「（人が）混乱した」
+graduate|g:graduate from A（from を落とさない）;m:graduate school「大学院」
+vary|g:vary from A to A「Aによって異なる」;f:various（形）、variety（名）、variable（変わりやすい）
+remove|g:remove A from B;f:名 removal
+insist|g:insist on doing、insist that S (should) 原形（要求のとき）
+examine|m:「検査する、調べる」。look into も同じ意味
+remind|g:remind A of B、remind A to do、remind A that 〜。remember は人を目的語にして「思い出させる」とは言えない
+contribute|g:contribute to A の to は前置詞。後ろは名詞・doing;m:よくない結果にも使う「〜の一因となる」
+warn|g:warn A of B、warn A not to do、warn A against doing
+connect|g:connect A with / to B。be connected with
+match|m:名「好敵手」be no match for A「Aにはかなわない」、「マッチ」
+convince|g:convince A of B、convince A that 〜、convince A to do;f:convinced「確信した」、convincing「説得力のある」
+associate|g:associate A with B;f:名 association「協会、連想」
+stress|m:「強調する」（stress の後ろに on は不要）
+rely|g:rely on A for B;f:reliable「頼れる」、reliant「頼っている」、reliance（名）。過去形 relied
+regret|g:regret doing「〜したことを後悔する」、regret to do「残念ながら〜する」;f:regretted。regrettable「残念な（物事）」、regretful「後悔している（人）」
+adopt|d:adopt「採用する、養子にする」、adapt「適応させる」、adept「熟達した」
+operate|m:operate on A「Aに手術をする」。「（会社を）経営する」
+extend|f:形 extensive「広範囲の」、名 extent「程度」、extension「延長」;d:expand は「体積・規模が広がる」
+blame|g:blame A for B＝blame B on A。be to blame for A「Aの責任がある」（受け身の意味でも to blame）
+consist|g:consist of A「Aから成る」。受け身・進行形にしない（be composed of と区別）。consist in A「Aにある」
+persuade|g:persuade A to do「説得して〜させる」。「説得しようとする」は try to persuade;f:persuasive「説得力のある」
+disappoint|f:disappointed「（人が）がっかりした」、disappointing「（物事が）期待外れの」
+expand|f:名 expansion。形 expansive;d:expend「費やす」と区別
+arrange|g:arrange for A to do「Aが〜するよう手配する」
+employ|m:「雇う」のほか「（方法を）用いる」;f:employer「雇い主」、employee「従業員」
+engage|m:「（注意を）引きつける、引き込む」。be engaged in A「Aに従事している」、be engaged to A「Aと婚約している」;f:engaging「魅力的な」
+abandon|m:「（計画を）あきらめる」にも「（人・場所を）見捨てる」にも使う
+encounter|g:他動詞なので encounter A（with は不要）
+bother|g:bother to do「わざわざ〜する」（否定文が多い）
+concentrate|g:concentrate on A。focus on も同じ
+adapt|g:adapt to A「Aに適応する」、adapt A to B;m:「（小説を）脚色する」;d:adopt「採用する」
+appeal|m:「上訴する」appeal to a higher court。appeal to A「Aに訴える、Aの心を引く」
+delay|g:be delayed「遅れる」。without delay「すぐに」
+import|m:名「重要性」。反対は export
+release|m:「（情報を）公表する」「（人を）釈放する」
+recover|g:recover from A;f:名 recovery
+suspect|g:suspect that 〜「〜だろうと思う」、doubt that 〜「〜ではないと思う」;m:名「容疑者」;f:suspicious「疑わしい、疑っている」、名 suspicion
+deliver|m:deliver a speech / judgment「演説する／判決を言い渡す」
+identify|g:identify A with B「AをBと同一視する」;f:identical「まったく同じ」、identity「身元」
+locate|g:be located in A「Aにある」;f:名 location
+occupy|f:occupation「職業」「占領」。occupied「使用中の」。be occupied with A「Aで忙しい」
+own|f:own up to A「Aを認める」;g:形 my own room。an own room とは言わない（a room of my own）
+expose|g:expose A to B の to は前置詞。be exposed to danger;f:名 exposure
+translate|g:translate A into B
+cure|g:cure A of B（from ではない）。heal は傷、treat は手当てする
+perceive|f:名 perception、形 perceptive;g:perceive A as B
+adjust|g:adjust to A「Aに慣れる」、adjust A to B。to は前置詞
+assist|g:assist A in doing（to do ではない）/ with 名詞
+embarrass|f:embarrassed「（人が）恥ずかしい」、embarrassing「（物事が）恥ずかしい思いをさせる」;d:ashamed は悪いことをして恥じる
+approve|g:approve of A「Aに賛成する」。他動詞なら「正式に承認する」;f:名 approval
+participate|g:participate in A＝take part in A。attend A は前置詞不要;f:participant「参加者」
+owe|g:owe A B / owe B to A;m:owing to A「Aのために」
+celebrate|d:celebrate は物事を祝う。congratulate A on B は人を祝う
+forgive|g:forgive A for B;f:forgave-forgiven
+seat|g:be seated「座っている」。seat は他動詞「座らせる」、sit は自動詞
+result|g:result in 結果、result from 原因（矢印の向きが逆）
+feature|m:動「特集する、主演させる」
+wheel|m:be at the wheel「運転している」
+value|f:valuable「価値の高い」。invaluable「計り知れないほど貴重な」（否定ではない）、valueless「価値のない」
+effect|d:effect は名詞、affect は動詞。have an effect on A;m:come into effect「（法律が）発効する」、in effect「事実上」
+individual|g:名「個人」としても形「個々の」としても使う
+influence|g:have an influence on A。動詞なら influence A（on は不要）;f:形 influential
+fee|d:fee は専門職・入場への料金、fare は運賃、charge はサービス料、fine は罰金
+rate|m:「割合」「速度」「料金」。at any rate「とにかく」
+sign|m:「兆候」「標識」。動「署名する」。名 signature「署名」
+service|m:「公共事業」「兵役」。日本語の「サービス（無料）」は free
+advance|g:in advance「前もって」;f:advanced「上級の、進歩した」
+industry|f:industrial「産業の」、industrious「勤勉な」（意味が違う）
+trade|m:動 trade A for B「AをBと交換する」
+progress|g:不可算。make progress（a をつけない）
+excuse|g:excuse A for B。名詞は「言い訳」make an excuse
+custom|d:custom は社会の習慣、habit は個人の癖;f:customs「税関、関税」、customer「客」
+passage|m:「（本の）一節」「通路」「（法案の）可決」「（時の）経過」
+economy|f:economic「経済の」、economical「節約になる」、economics「経済学」（単数扱い）
+track|m:keep track of A「Aの経過を追う」
+sight|g:at the sight of A「Aを見て」。catch / lose sight of
+taste|m:「好み、センス」。tasteful「趣味のよい」、tasty「おいしい」
+range|g:range from A to B「AからBに及ぶ」;m:a wide range of A
+appointment|d:appointment は人と会う約束、診察の予約。reservation は席・部屋の予約。promise は「〜するという約束」
+patient|f:名 patience「忍耐」。反対 impatient;g:be patient with A
+project|m:動「見積もる、予測する」「映し出す」
+favor|g:in favor of A「Aに賛成して」。ask a favor of A「Aに頼みごとをする」;f:favorable「好意的な、有利な」、favorite「お気に入りの」
+risk|g:risk doing「〜する危険を冒す」（to do は不可）;m:at the risk of A
+benefit|g:A benefits from B「AがBから利益を得る」、B benefits A「BがAのためになる」;f:beneficial「有益な」
+relative|m:形「相対的な」、relative to A「Aに比べて」。名「親戚」
+characteristic|g:be characteristic of A「Aに特有である」
+pain|m:take pains to do「〜しようと骨を折る」;f:painful、painstaking「骨の折れる」
+principle|d:principle「原則」、principal「主な、校長」。発音は同じ;g:in principle「原則として」
+duty|m:「関税」duty-free。on duty「勤務中で」
+medium|f:複数形は media
+mass|f:形 massive「巨大な」。the masses「大衆」
+furniture|g:不可算。a piece of furniture と数え、many ではなく much を使う
+property|m:「財産」のほかに「（物の）特性」;f:proper（適切な）とは別
+reward|g:reward A for B with C;f:rewarding「やりがいのある」
+desert|m:動「見捨てる」（アクセントは後ろ）;d:dessert「デザート」
+vote|g:vote for / against A
+impact|g:have an impact on A
+alternative|g:have no alternative but to do「〜するしかない」;d:alternate「交互の」
+harm|g:do harm to A＝do A harm;f:harmful to A「Aに有害な」
+capacity|m:「収容力」「能力」のほか in one's capacity as A「Aの立場で」
+access|g:have access to A。動詞なら access A（to は不要）;f:accessible
+quantity|d:quantity は量、quality は質

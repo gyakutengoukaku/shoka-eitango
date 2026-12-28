@@ -1,0 +1,18 @@
+that|The fact [that] he lied surprised everyone.|I heard the news [that] the team had won.|This is the letter [that] she wrote.;It was yesterday [that] I met him.;The box is so heavy [that] I cannot lift it.|同格の that（名詞の内容を説明）。後ろは完全な文
+that|The house [that] stands on the hill is ours.|The law [that] was passed last year is strict.|I know [that] you are right.;The idea [that] money brings happiness is common.;I was so tired [that] I slept early.|関係代名詞の that。後ろに主語か目的語が欠けている
+that|It is clear [that] he is guilty.|It is important [that] we vote.|It was Tom [that] broke the window.;The book [that] I read was long.;The hope [that] he is alive is fading.|形式主語 it の中身を表す that 節
+as|[As] it was late, we went home.|[As] he had no money, he could not go.|[As] we grow older, we become wiser.;Do [as] you are told.;She works [as] a lawyer.|理由の as「〜なので」
+as|He is famous [as] a painter.|She was regarded [as] a leader.|He sang [as] he walked.;Leave the room [as] it is.;[As] I was tired, I went to bed.|前置詞の as「〜として」
+like|She swims [like] a fish.|He looks [like] his father.|I would [like] a cup of tea.;Do you [like] jazz?;He [likes] to read at night.|前置詞の like「〜のように」
+to do|He was the first man [to walk] on the moon.|I have nothing [to say] about it.|She went to Rome [to study] art.;It is easy [to learn] the rules.;I am happy [to see] you.|形容詞の働き（前の名詞を説明する）to 不定詞
+to do|She got up early [to catch] the train.|He stopped [to look] at the map.|[To win] is not everything.;I want something [to drink].;Her dream is [to be] a judge.|副詞の働き（目的「〜するために」）の to 不定詞
+to do|His plan is [to open] a shop.|I decided [to leave] early.|I need a pen [to write] with.;We work [to live].;He grew up [to be] a doctor.|名詞の働き（〜すること）の to 不定詞
+-ing|The man [sitting] by the door is my uncle.|Look at the bird [singing] in the tree.|[Sitting] too long is bad for you.;He is good at [singing].;He is [sitting] on the floor.|名詞を説明する現在分詞
+-ing|[Walking] every day keeps you healthy.|He is fond of [cooking].|The boy [walking] there is Ken.;[Walking] home, I met her.;She is [cooking] dinner.|動名詞「〜すること」
+it|[It] is hard to please him.|[It] is a pity that you cannot come.|[It] is raining hard.;[It] was in Paris that they met.;I lost my key, but I found [it].|形式主語の it（to 不定詞・that 節を受ける）
+it|[It] was the driver who called the police.|[It] is money that he wants most.|[It] is true that he is rich.;[It] takes an hour to get there.;[It] is getting dark.|強調構文 it is 〜 that / who
+what|I know [what] he wants.|[What] she said was true.|[What] time is it?;I asked him [what] size he wore.;[What] a beautiful day it is!|関係代名詞・名詞節を作る what「〜するもの・こと」
+if|I wonder [if] she will come.|He asked me [if] I was hungry.|[If] it rains, we will stay home.;Call me [if] you need help.;[If] I were you, I would go.|「〜かどうか」の if
+while|[While] I was out, someone called me.|He fell asleep [while] he was reading.|[While] I like the color, I don't like the shape.;I like tea, [while] my wife prefers coffee.;Wait here for a [while].|「〜する間に」の while（時）
+since|[Since] you are here, please help me.|[Since] it was Sunday, the bank was closed.|I have known him [since] 2010.;Ten years have passed [since] he died.;She has lived here [since] she was a child.|理由の since「〜だから」
+would|When I was a child, I [would] often swim in the river.|After dinner, he [would] sit there for hours.|If I were rich, I [would] buy it.;He said he [would] come.;[Would] you open the door?|過去の習慣「よく〜したものだ」の would

@@ -1,0 +1,24 @@
+involve|Learning a language involves not only memorizing words but also understanding the way people think.|言語を学ぶことには、単語を覚えることだけでなく、人々の考え方を理解することも含まれる。|involve＝伴う、含む／not only A but also B／the way S V「〜する仕方」
+prevent|What prevents many people from speaking out is the fear of being laughed at.|多くの人が意見をはっきり言えないのは、笑われるのを恐れているからだ。|what 節が主語／prevent A from doing／being laughed at（受け身の動名詞）
+assume|It is often assumed that new technology always makes our lives easier, but this is not necessarily the case.|新しい技術は常に私たちの生活を楽にすると思われがちだが、必ずしもそうとは限らない。|it is assumed that／not necessarily 部分否定／be the case「事実である」
+extent|The extent to which we can trust the news depends on where it comes from.|ニュースをどの程度信頼できるかは、その出どころによって決まる。|the extent to which「〜する程度」／depend on＋間接疑問
+regard|The right to privacy, once regarded as a luxury, is now considered essential to a free society.|プライバシーの権利は、かつてはぜいたくと見なされていたが、今では自由な社会に不可欠だと考えられている。|挿入の分詞構文 (once) regarded as／be essential to
+deny|There is no denying that the law has failed to keep up with the changes in society.|法律が社会の変化に追いつけていないことは否定できない。|there is no doing「〜できない」／fail to do／keep up with
+result|The fact that crime has fallen does not necessarily mean that people feel safer as a result.|犯罪が減ったという事実は、その結果人々が前より安心していることを必ずしも意味しない。|同格の that／not necessarily
+aware|Few people are aware of how much water is needed to produce a single cup of coffee.|たった1杯のコーヒーを作るのにどれだけの水が必要かを知っている人はほとんどいない。|few「ほとんど〜ない」／be aware of＋間接疑問
+rather|The problem lies not so much in the rules themselves as in the way they are applied.|問題は、規則そのものというより、その適用のされ方にある。|not so much A as B「AというよりむしろB」／lie in
+attribute|The rise in obesity can be attributed in part to the fact that we spend far more time sitting than our grandparents did.|肥満の増加は、1つには、私たちが祖父母よりもはるかに長い時間座って過ごしていることが原因と考えられる。|attribute A to B の受け身／in part／did＝spent time sitting
+provide|Schools should provide children with opportunities to make mistakes and learn from them.|学校は、子どもたちに失敗してそこから学ぶ機会を与えるべきだ。|provide A with B／不定詞が opportunities を説明
+compare|Compared with people in cities, those living in the countryside tend to have closer ties with their neighbors.|都市の人々と比べると、田舎に住む人々は近所の人とより親密なつながりを持つ傾向がある。|compared with／those living＝people living／tend to do
+enable|The invention of printing enabled ideas to spread faster than ever before.|印刷術の発明によって、思想はかつてないほど速く広まるようになった。|無生物主語は「〜によって」と訳す／enable A to do／than ever before
+judge|We are too quick to judge others by their appearance without considering the situation they are in.|私たちは、相手が置かれている状況を考えずに、外見で人を判断するのが早すぎる。|too quick to do／the situation (which) they are in
+essential|It is essential that every citizen be treated equally, regardless of wealth or social position.|富や社会的地位にかかわらず、すべての市民が平等に扱われることが不可欠である。|it is essential that S＋原形／regardless of
+demand|The more information we have, the more difficult it becomes to decide what is worth our attention.|情報が多くなればなるほど、何が注意を向けるに値するかを決めるのは難しくなる。|the＋比較級, the＋比較級／it は to decide 以下
+exist|Had it not been for the support of local people, the festival would no longer exist.|地元の人々の支えがなかったら、その祭りはもう存在していないだろう。|if it had not been for の倒置／no longer
+consequence|Decisions made in haste often have consequences that nobody could have foreseen.|慌てて下された決定は、だれも予測できなかったような結果をもたらすことが多い。|made in haste が decisions を説明／could have＋過去分詞
+replace|Machines may replace human workers in many fields, but it does not follow that they can understand human feelings.|機械は多くの分野で人間の労働者に取って代わるかもしれないが、だからといって人間の感情を理解できるということにはならない。|replace／it does not follow that「〜ということにはならない」
+argue|Some argue that voting should be made compulsory, while others insist that people have the right not to vote.|投票を義務にすべきだと主張する人もいれば、投票しない権利があると言い張る人もいる。|some 〜, others …／make A C の受け身／the right not to do
+hardly|It was not until she lived abroad that she realized how little she knew about her own country.|彼女は外国に住んで初めて、自分が母国についていかに知らないかに気づいた。|it is not until A that B「AしてはじめてB」／how little
+suffer|Those who suffer most from climate change are often the ones who have contributed least to it.|気候変動に最も苦しむ人々は、それを引き起こすことに最も関わっていない人々であることが多い。|those who／contribute to「〜の一因となる」／it＝climate change
+threat|Far from being a threat to local culture, tourism can help to keep old traditions alive.|観光は地元の文化への脅威であるどころか、古い伝統を守り続けるのに役立つことがある。|far from doing「〜どころか」／keep A C
+reflect|The words we choose reflect not just what we think but who we are.|私たちが選ぶ言葉は、考えていることだけでなく、自分がどんな人間であるかも映し出している。|not just A but B／who we are「自分がどういう人か」

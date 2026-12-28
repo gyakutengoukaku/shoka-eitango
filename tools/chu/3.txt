@@ -1,0 +1,150 @@
+stem|g:stem from A「Aから生じる」
+contract|m:動「縮む」「（病気に）かかる」。名「契約」breach of contract「契約違反」
+protest|g:protest against A
+objective|m:名「目標」。形「客観的な」⇔ subjective「主観的な」
+witness|m:動「目撃する」。名「証人、目撃者」。bear witness to A
+trial|g:on trial「裁判にかけられて」、stand trial「裁判を受ける」
+grain|m:a grain of truth「わずかな真実」
+sentence|m:動「刑を宣告する」be sentenced to five years in prison
+guilty|g:be guilty of A ⇔ be innocent of A;f:名 guilt（有罪、罪悪感）
+vital|g:be vital to A＝essential
+contemporary|m:「現代の」と「同時代の（人）」
+accustomed|g:be accustomed to doing＝be used to doing。to の後ろは動名詞
+keen|g:be keen on A / to do
+exhausted|d:exhausted「（人が）疲れ切った」、exhausting「（物事が）疲れさせる」、exhaustive「徹底的な」
+genuine|d:generous「気前のよい」と形が似ている
+latter|g:the latter「後者」。later「後で」と区別
+peculiar|g:be peculiar to A「Aに特有の」
+innocent|g:be innocent of A;f:名 innocence
+relevant|g:be relevant to A;f:反対 irrelevant
+inclined|g:be inclined to do「〜したい、〜しがち」
+desperate|g:be desperate for A / to do;f:desperately
+consistent|g:be consistent with A「Aと一致する」、consist of「成る」とは別
+lately|d:lately「最近」、late「遅く」
+scarcely|g:否定語。Scarcely had S 過去分詞 when 〜（倒置）
+whereas|g:接続詞「一方〜」。後ろは主語＋動詞。対比を表す while と同じ
+declare|m:「（税関で）申告する」「宣言する」
+arise|f:arose-arisen。自動詞;g:arise from A。raise, rise と区別
+transform|g:transform A into B
+distinguish|g:distinguish A from B＝tell A from B;f:distinguished「著名な」、distinct、distinction
+cope|g:cope with A＝deal with A
+occur|g:自動詞。受け身にしない;m:occur to A「（考えが）浮かぶ」;f:occurred と r を重ねる。名 occurrence
+hesitate|g:hesitate to do。Do not hesitate to do「遠慮なく〜してください」
+conclude|f:名 conclusion、形 conclusive「決定的な」
+guarantee|g:be guaranteed to do
+forbid|g:forbid A to do。prohibit / ban A from doing と形が違う;f:forbade-forbidden
+punish|g:punish A for B;f:名 punishment。capital punishment「死刑」
+define|g:define A as B;f:definition、definite「明確な」
+deceive|f:名 deceit, deception。形 deceptive
+convey|g:convey A to B
+enhance|d:enhance「（価値・質を）高める」。increase は数量を増やす
+exceed|f:excess（名）、excessive（形）、exceedingly（副）;g:exceed A（over は不要）
+cooperate|g:cooperate with 人 in 事
+inherit|g:inherit A from B;f:名 inheritance「相続」、heritage「遺産」
+modify|f:名 modification
+derive|g:be derived from A / derive from A「Aに由来する」
+imitate|f:名 imitation。d:intimate「親密な」
+rid|g:rid A of B、get rid of A
+deserve|g:deserve to do / A。deserve doing は受け身の意味
+continent|f:continental
+insurance|f:insure（動）。insurance policy「保険証券」
+affair|m:「出来事、情勢」foreign affairs「外交」
+exception|g:with the exception of A、without exception;f:exceptional「例外的に優れた」
+reputation|g:have a reputation for A
+sympathy|f:sympathetic「同情的な」、sympathize with A;d:empathy「共感」
+dispute|m:in dispute「論争中で」、beyond dispute「議論の余地なく」
+justice|m:「公正」「裁判」「裁判官」。bring A to justice「Aを裁きにかける」;f:justify「正当化する」、反対 injustice
+privilege|f:privileged「特権のある」;g:have the privilege of doing
+circumstances|g:under the circumstances「そういう事情なので」。under no circumstances は文頭で倒置
+boundary|d:border は国境、boundary は境界線全般
+committee|f:commit と同じ語源。e, m, t, e を2つずつ重ねる
+priority|g:give priority to A。take priority over A;f:prior to A「Aより前に」
+insight|g:insight into A
+motive|d:motive「動機」、motif「主題」、motivation「やる気」。a motive for the crime「犯行の動機」
+logic|f:logical。反対 illogical
+incident|d:incident「事件、出来事」、accident「事故」、incidence「発生率」
+penalty|m:the death penalty「死刑」
+discrimination|g:discrimination against A;f:discriminate
+statue|d:statue「像」、status「地位」、statute「法令」
+opponent|f:oppose, opposite と同じ仲間
+code|m:「法典、規範」the criminal code「刑法典」
+precious|d:previous「前の」と形が似ている
+loyal|d:loyal「忠実な」（名 loyalty）、royal「王の」
+isolated|g:be isolated from A
+generous|f:名 generosity;g:be generous with A「Aを惜しまない」
+reluctant|g:be reluctant to do;f:名 reluctance。副 reluctantly
+adequate|g:be adequate for A;f:反対 inadequate
+mutual|g:mutual understanding「相互理解」。in common より「互いに」の意味が強い
+indifferent|g:be indifferent to A。different の反対ではない
+aggressive|m:「攻撃的な」のほか「積極的な」
+liberal|m:「気前のよい」「自由主義の」。liberal arts「一般教養」
+prior|g:prior to A（than ではない）＝before
+deaf|g:turn a deaf ear to A「Aに耳を貸さない」
+ignorant|g:be ignorant of A;f:ignore「無視する」とは意味が違う
+merely|g:not merely A but (also) B
+literally|d:literally「文字どおり」、literary「文学の」、literate「読み書きのできる」
+regardless|g:regardless of A。regardless of whether 〜 のように節もとる
+submit|g:submit A to B「提出する」、submit to A「服従する」＝hand in / give in to;f:submitted
+conform|g:conform to A「Aに従う」
+confine|g:confine A to B。be confined to bed
+dedicate|g:be dedicated to doing（to は前置詞）
+advocate|m:名「擁護者、弁護士」。動は advocate A（for は不要）
+acknowledge|g:acknowledge A as B;m:「感謝を述べる」「受け取ったと知らせる」
+violate|f:名 violation。in violation of the law「法律に違反して」
+enforce|m:「（法律を）施行する」。law enforcement「法の執行」
+betray|m:「裏切る」のほか「（感情を）うっかり表に出す」
+persist|g:persist in A;f:persistent「しつこい、長く続く」
+conceive|g:conceive of A as B;f:名 concept, conception
+compensate|g:compensate for A＝make up for A。compensate A for B「AにBの補償をする」;f:名 compensation
+suspend|m:「一時停止する」「つるす」「停学にする」
+precede|d:precede「先に来る」、proceed「進む」;f:形 unprecedented「前例のない」、名 precedent「判例、先例」
+compromise|g:compromise with 人 on 事;m:「（信用などを）危うくする」
+liable|g:be liable to do「〜しがちである」、be liable for A「Aに法的責任がある」
+refrain|g:refrain from doing
+suppress|d:suppress「抑える」、oppress「（人々を）圧迫する」、depress「落ち込ませる」
+assess|f:名 assessment
+resume|m:「再開する」。résumé「履歴書」は別の語
+infer|g:infer A from B;f:inferred。名 inference
+abolish|f:名 abolition。abolish slavery / the death penalty「廃止する」
+confess|g:confess to A / doing。to は前置詞
+disregard|g:名詞は disregard for A
+behalf|g:on behalf of A＝on A's behalf「Aを代表して、Aのために」
+proverb|d:proverb「ことわざ」、verb「動詞」
+consent|g:consent to A。without A's consent「Aの同意なしに」。informed consent
+ambiguous|d:ambiguous「2通り以上に取れる」、vague「ぼんやりした」
+subsequent|g:subsequent to A「Aの後に」;f:subsequently
+hostile|g:be hostile to A
+competent|d:competent「有能な」、competitive「競争力のある」
+indispensable|g:be indispensable to A。dispense with A「Aなしで済ます」の仲間
+absurd|d:absurd「ばかげた」、absorb「吸収する」
+notable|d:notable「注目すべき」、noticeable「目立つ」、notorious「悪名高い」
+addicted|g:be addicted to A。to は前置詞なので後ろは名詞・動名詞
+vulnerable|g:be vulnerable to A
+inherent|g:be inherent in A
+drastically|f:drastic「思い切った」
+hence|g:後ろに名詞だけ続けられる（hence the name「だからその名がある」）
+via|g:前置詞「〜経由で」＝by way of A
+owing|g:owing to A＝because of A。後ろは名詞
+contend|g:contend that 〜「主張する」、contend with A「戦う」
+comply|g:comply with A＝abide by A, obey A;f:名 compliance
+adhere|g:adhere to A＝stick to A
+deficiency|g:a deficiency of / in A
+jury|d:jury「陪審団」、judge「裁判官」、juror「陪審員1人」
+amendment|f:amend（動）「（法律を）修正する」;d:mend「直す」
+legacy|d:legacy「遺産」、legal「法律の」
+verge|g:on the verge of A「Aの寸前で」
+accord|g:in accordance with A「Aに従って」、according to A「Aによれば」
+wicked|f:発音は「ウィキッド」。過去分詞の形だが形容詞
+transparent|f:名 transparency「透明性」
+compulsory|d:compulsory「義務の」⇔ optional、voluntary。compel A to do の仲間
+prone|g:be prone to A / to do「〜しがちである」
+compatible|g:be compatible with A
+susceptible|g:be susceptible to A＝vulnerable to A
+mandatory|d:mandatory＝compulsory、obligatory「義務の」
+lest|g:lest S (should) 原形「〜しないように」。中に not は入れない
+sue|g:sue A for B「BのことでAを訴える」。名 lawsuit
+condemn|g:condemn A to death「死刑を宣告する」、condemn A for B「非難する」
+legitimate|f:反対 illegitimate。名 legitimacy「正当性」
+notorious|g:be notorious for A。famous の悪い意味
+testify|f:名 testimony「証言」
+plead|g:plead guilty「罪を認める」、plead with A「Aに嘆願する」

@@ -1,0 +1,12 @@
+Many people believe that reading fast is a sign of intelligence. Studies show, however, that [it] often leads to poor understanding.|reading fast,intelligence,a sign,poor understanding|速く読むことは知性のしるしだと信じる人が多い。しかし研究によると、それは理解の浅さにつながることが多い。|it＝reading fast。「理解の浅さにつながる」のは何かを考える
+The climate of the north is much colder than [that] of the south.|the climate,the north,the cold,the country|北部の気候は南部の気候よりずっと寒い。|比較の that は前の名詞（the climate）の繰り返しを避ける
+The city built a new road through the forest. [This] made many animals lose their homes.|市が森に新しい道を造ったこと,森,動物たち,新しい家|市は森を通る新しい道を造った。これによって多くの動物がすみかを失った。|this は前の文全体を指す
+Companies collect data about their customers, and [they] rarely explain how the data will be used.|companies,customers,data,how the data will be used|企業は顧客のデータを集めるが、それがどう使われるかを説明することはめったにない。|説明する側はだれか → companies
+Dogs and cats are both popular pets. The former need daily walks, while [the latter] can live indoors.|cats,dogs,pets,walks|犬も猫も人気のペットだ。前者は毎日の散歩が必要だが、後者は室内で暮らせる。|the former＝前者、the latter＝後者
+Some judges think the law is too strict. Those who disagree say that without [it] crime would rise.|the law,crime,disagreement,a judge|その法律は厳しすぎると考える裁判官もいる。反対の人は、それがなければ犯罪が増えると言う。|it＝the law
+He was told to apologize, but he refused to [do so].|apologize,refuse,be told,agree|彼は謝るように言われたが、そうすることを拒んだ。|do so は前の動詞句の代わり
+Children learn best when they are allowed to fail. Parents who prevent [this] do more harm than good.|子どもが失敗すること,子どもが学ぶこと,親が害を与えること,親が許すこと|子どもは失敗を許されるときに最もよく学ぶ。これを妨げる親は有害無益だ。|妨げる対象 → 子どもが失敗すること
+Not everyone who can vote does so. In the last election, only half of [them] went to the polls.|投票できる人々,投票した人々,候補者,全国民|投票できる人がみな投票するわけではない。前回の選挙では、その半分しか投票所に行かなかった。|them＝everyone who can vote
+The scientist repeated the test ten times. [Such] care is rare today.|テストを10回くり返すほどの慎重さ,科学者への世話,珍しい病気の治療,現代の科学|その科学者は実験を10回くり返した。このような慎重さは今日では珍しい。|such は前の内容を受けて「そのような」
+Machines can now translate speech in seconds. What was once a dream has become a reality, and few people find [it] surprising.|機械が数秒で話し言葉を訳せること,夢を見ること,数秒という時間,現実の生活|今では機械が数秒で話し言葉を翻訳できる。かつての夢が現実となり、それを驚くべきことと思う人はほとんどいない。|it は前の内容（夢が現実になったこと）を受ける
+Those who work at night often sleep less than those who do not. [The same] is true of people with small children.|睡眠時間が短くなりがちなこと,夜に働くこと,子どもが小さいこと,よく眠れること|夜に働く人はそうでない人より睡眠が短いことが多い。小さな子どものいる人にも同じことが言える。|the same is true of 〜「同じことが〜にも当てはまる」

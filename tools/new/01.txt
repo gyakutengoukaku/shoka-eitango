@@ -1,0 +1,193 @@
+gene|名|遺伝子|dominant gene=優性遺伝子;gene therapy=遺伝子治療|Scientists found a gene linked to memory.|科学者は記憶に関わる遺伝子を見つけた。
+amaze|動|をひどく驚かせる|be amazed at 〜=〜に驚嘆する|Her talent never fails to amaze me.|彼女の才能にはいつも驚かされる。
+laboratory|名|実験室；研究所|a research laboratory=研究所;laboratory animals=実験動物|The samples were tested in a laboratory.|その試料は実験室で検査された。
+alarm|名・動|警報；不安；を不安にさせる|set the alarm=目覚ましをかける;false alarm=誤報|The fire alarm went off at midnight.|真夜中に火災警報が鳴った。
+physician|名|医師；内科医|consult a physician=医師に診てもらう|Ask your physician before taking this drug.|この薬を飲む前に医師に相談しなさい。
+statistics|名|統計；統計学|according to statistics=統計によると|Statistics show that crime is falling.|統計は犯罪の減少を示している。
+conservation|名|保護；保存|wildlife conservation=野生生物の保護;energy conservation=省エネ|The group works for forest conservation.|その団体は森林保護に取り組んでいる。
+predator|名|捕食者；肉食動物|a natural predator=天敵|Small fish swim in groups to avoid predators.|小魚は捕食者を避けるため群れで泳ぐ。
+evil|形・名|邪悪な；悪|good and evil=善と悪;a necessary evil=必要悪|The hero fights against evil.|主人公は悪と戦う。
+lend|動|を貸す|lend A B=AにBを貸す;lend a hand=手を貸す|Could you lend me your umbrella?|傘を貸してもらえますか。
+scare|動・名|をおびえさせる；恐怖|be scared of 〜=〜を怖がる;scare away 〜=〜をおどして追い払う|The loud noise scared the birds away.|大きな音で鳥たちが逃げた。
+motor|名・形|モーター；運動の|motor skills=運動能力;motor vehicle=自動車|The motor suddenly stopped working.|モーターが突然動かなくなった。
+haven|名|避難所；安息の地|a safe haven=安全な避難場所;tax haven=租税回避地|The island is a haven for rare birds.|その島は珍しい鳥の楽園だ。
+glance|動・名|ちらっと見る；一見|glance at 〜=〜をちらっと見る;at first glance=一見したところ|He glanced at his watch and stood up.|彼は時計をちらっと見て立ち上がった。
+tissue|名|（生物の）組織；ティッシュ|muscle tissue=筋組織|The disease damages lung tissue.|その病気は肺の組織を傷つける。
+liquid|名・形|液体；液体の|liquid assets=流動資産|Water is a clear liquid.|水は透明な液体だ。
+glacier|名|氷河|melting glaciers=溶けつつある氷河|The glacier is shrinking every year.|その氷河は毎年縮んでいる。
+primate|名|霊長類|non-human primates=ヒト以外の霊長類|Humans and apes are both primates.|人間も類人猿も霊長類である。
+correlation|名|相関関係|a correlation between A and B=AとBの相関関係|There is a strong correlation between income and health.|収入と健康には強い相関がある。
+plain|形・名|明白な；質素な；平野|in plain English=わかりやすい英語で;make it plain that 〜=〜をはっきりさせる|He explained the law in plain English.|彼はその法律をやさしい英語で説明した。
+marine|形|海の；海洋の|marine life=海洋生物|Plastic waste harms marine life.|プラスチックごみは海洋生物を害する。
+exhibit|動・名|を展示する；を示す；展示品|exhibit signs of 〜=〜の兆候を示す;on exhibit=展示されて|The museum exhibits works by local artists.|その美術館は地元の画家の作品を展示している。
+pile|名・動|積み重ね；を積み上げる|a pile of 〜=〜の山;pile up=積み重なる|A pile of books lay on the desk.|机の上に本が山積みになっていた。
+frustrate|動|をいらいらさせる；を挫折させる|be frustrated with 〜=〜にいら立つ|The delay frustrated all the passengers.|遅れは乗客全員をいらだたせた。
+wed|動|と結婚する|newly wed=新婚の|The couple wed in a small church.|二人は小さな教会で結婚した。
+misunderstand|動|を誤解する|misunderstand A as B=AをBと誤解する|Please don't misunderstand my words.|私の言葉を誤解しないでください。
+orbit|名・動|軌道；の周りを回る|in orbit=軌道上に;go into orbit=軌道に乗る|The satellite orbits the earth twice a day.|その衛星は1日に2回地球を回る。
+asteroid|名|小惑星|asteroid belt=小惑星帯|A large asteroid hit the earth long ago.|はるか昔、大きな小惑星が地球に衝突した。
+infection|名|感染；感染症|a viral infection=ウイルス感染;the risk of infection=感染の危険|Washing your hands prevents infection.|手洗いは感染を防ぐ。
+architecture|名|建築；建築様式|modern architecture=現代建築|She is studying architecture in Rome.|彼女はローマで建築を学んでいる。
+prefecture|名|県|the prefecture of 〜=〜県|He was born in Nagano Prefecture.|彼は長野県で生まれた。
+administration|名|管理；行政；政権|business administration=経営学;the present administration=現政権|The new administration promised lower taxes.|新政権は減税を約束した。
+unpleasant|形|不愉快な|an unpleasant smell=いやなにおい|The medicine has an unpleasant taste.|その薬はいやな味がする。
+Arctic|形・名|北極の；（the 〜）北極|the Arctic Ocean=北極海|Arctic ice is melting quickly.|北極の氷は急速に溶けている。
+deaf|形|耳の聞こえない|turn a deaf ear to 〜=〜に耳を貸さない;be deaf to 〜=〜を聞こうとしない|He was deaf to all advice.|彼はどんな助言も聞こうとしなかった。
+immune|形|免疫のある；影響を受けない|immune system=免疫系;be immune to 〜=〜に免疫がある|No one is immune to stress.|ストレスと無縁な人はいない。
+load|名・動|荷；を積む|a heavy load=重い荷物;load A with B=AにBを積む|They loaded the truck with boxes.|彼らはトラックに箱を積んだ。
+overwhelm|動|を圧倒する|be overwhelmed by 〜=〜に圧倒される|She was overwhelmed by the amount of work.|彼女は仕事の量に圧倒された。
+pronounce|動|を発音する；を宣言する|pronounce A dead=Aの死亡を宣告する|How do you pronounce this word?|この単語はどう発音しますか。
+grab|動|をつかむ|grab hold of 〜=〜をつかむ;grab a bite=軽く食べる|He grabbed my arm and pulled me back.|彼は私の腕をつかんで引き戻した。
+bob|動|上下に動く|bob up and down=ひょこひょこ上下する|The boat bobbed on the waves.|ボートは波に揺られて上下した。
+classify|動|を分類する|classify A as B=AをBに分類する|Whales are classified as mammals.|クジラは哺乳類に分類される。
+mount|動・名|に登る；増える；山|mounting pressure=高まる圧力;mount a campaign=運動を始める|Pressure on the minister is mounting.|大臣への圧力が高まっている。
+undergo|動|を経験する；（手術など）を受ける|undergo surgery=手術を受ける;undergo a change=変化をとげる|He underwent surgery on his knee.|彼はひざの手術を受けた。
+neuron|名|神経細胞|motor neuron=運動神経細胞|The brain has billions of neurons.|脳には何十億もの神経細胞がある。
+abuse|名・動|虐待；乱用；を虐待する|child abuse=児童虐待;drug abuse=薬物乱用|The official abused his power.|その役人は権力を乱用した。
+fate|名|運命|decide one's fate=運命を決める;seal one's fate=運命を決定づける|The court will decide his fate.|裁判所が彼の運命を決める。
+allergy|名|アレルギー|have an allergy to 〜=〜にアレルギーがある|I have an allergy to eggs.|私は卵アレルギーだ。
+folk|名・形|人々；民間の|folk music=民族音楽;folk tale=民話|Country folk are usually friendly.|田舎の人々はたいてい親しみやすい。
+fare|名・動|運賃；やっていく|bus fare=バス代;fare well=うまくいく|The train fare went up last month.|先月、電車の運賃が上がった。
+galaxy|名|銀河|the Galaxy=銀河系|There are billions of stars in our galaxy.|私たちの銀河には何十億もの星がある。
+skeleton|名|骨格；がい骨|a skeleton in the closet=他人に知られたくない秘密|They found the skeleton of a dinosaur.|彼らは恐竜の骨格を見つけた。
+sibling|名|兄弟姉妹|sibling rivalry=兄弟間の競争心|Do you have any siblings?|兄弟姉妹はいますか。
+charm|名・動|魅力；お守り；を魅了する|a lucky charm=幸運のお守り;work like a charm=魔法のようにうまくいく|The old town has a special charm.|その古い町には独特の魅力がある。
+magnetic|形|磁気の；人を引きつける|magnetic field=磁場|The earth has a magnetic field.|地球には磁場がある。
+crack|名・動|ひび；にひびが入る|crack down on 〜=〜を厳しく取り締まる;crack a joke=冗談を言う|There is a crack in the wall.|壁にひびが入っている。
+heal|動|を治す；治る|heal a wound=傷を治す|The cut healed in a week.|切り傷は1週間で治った。
+log|名・動|丸太；記録；を記録する|log in=ログインする;keep a log=記録をつける|The cabin is made of logs.|その小屋は丸太でできている。
+leap|動・名|跳ぶ；飛躍|by leaps and bounds=飛躍的に;leap year=うるう年;leap to a conclusion=結論に飛びつく|The cat leaped onto the table.|ネコはテーブルに跳び乗った。
+complicate|動|を複雑にする|complicate matters=事態を複雑にする|His lie only complicated the matter.|彼のうそは問題を複雑にしただけだった。
+compliment|名・動|ほめ言葉；をほめる|pay A a compliment=Aをほめる;compliment A on B=AのBをほめる|She complimented me on my English.|彼女は私の英語をほめてくれた。
+shade|名|日陰；色合い|in the shade=日陰で;a shade of 〜=〜の色合い|We rested in the shade of a tree.|私たちは木陰で休んだ。
+jury|名|陪審；審査員団|a member of the jury=陪審員|The jury found him not guilty.|陪審は彼を無罪とした。
+ethic|名|倫理；（〜s）倫理学|work ethic=勤労意識;code of ethics=倫理規定|The company values a strong work ethic.|その会社は高い勤労意識を重んじる。
+dementia|名|認知症|suffer from dementia=認知症を患う|My grandfather suffers from dementia.|祖父は認知症を患っている。
+queue|名・動|（順番待ちの）列；列を作る|stand in a queue=列に並ぶ;jump the queue=列に割り込む|There was a long queue for tickets.|切符を求める長い列ができていた。
+pesticide|名|殺虫剤；農薬|pesticide use=農薬の使用|Some pesticides are harmful to bees.|農薬の中にはハチに有害なものがある。
+fancy|形・動・名|しゃれた；高級な；を好む；空想|take a fancy to 〜=〜が気に入る;fancy doing=〜したい気がする|They had dinner at a fancy restaurant.|彼らは高級レストランで夕食をとった。
+obese|形|肥満の|obese children=肥満の子どもたち|Obese people have a higher risk of heart disease.|肥満の人は心臓病の危険が高い。
+filter|名・動|ろ過器；をろ過する|filter out 〜=〜を取り除く|This device filters dust out of the air.|この装置は空気からほこりを取り除く。
+bet|動・名|賭ける；きっと〜だと思う；賭け|bet A on B=AをBに賭ける;I bet (that) 〜=きっと〜だ;You bet.=もちろん|I bet it will rain tomorrow.|明日はきっと雨だ。
+chew|動|をかむ|chew on 〜=〜をかむ;bite off more than one can chew=手に余ることをしようとする|Chew your food well.|食べ物はよくかみなさい。
+seal|動・名|を密封する；アザラシ；印|seal off 〜=〜を封鎖する;seal a deal=取引をまとめる|She sealed the envelope and mailed it.|彼女は封筒に封をして投函した。
+migrate|動|移住する；（鳥などが）渡る|migrate to 〜=〜へ移住する|These birds migrate south in winter.|この鳥は冬に南へ渡る。
+compound|名・形・動|化合物；複合の；を悪化させる|a chemical compound=化合物;compound interest=複利|Water is a compound of hydrogen and oxygen.|水は水素と酸素の化合物だ。
+disgust|名・動|嫌悪；をうんざりさせる|in disgust=うんざりして;be disgusted with 〜=〜にうんざりする|She turned away in disgust.|彼女はうんざりして顔をそむけた。
+decorate|動|を飾る|decorate A with B=AをBで飾る|We decorated the room with flowers.|私たちは部屋を花で飾った。
+rear|名・形・動|後部；後ろの；を育てる|at the rear of 〜=〜の後ろに;rear children=子どもを育てる|The exit is at the rear of the bus.|出口はバスの後ろにある。
+congress|名|（C〜）米国議会；会議|a member of Congress=米国議会議員|Congress passed the bill last week.|議会は先週その法案を可決した。
+mankind|名|人類|the history of mankind=人類の歴史|War has caused mankind great pain.|戦争は人類に大きな苦しみをもたらしてきた。
+Muslim|名・形|イスラム教徒（の）|a Muslim country=イスラム教国|Muslims pray five times a day.|イスラム教徒は1日に5回祈る。
+landmine|名|地雷|clear landmines=地雷を除去する|Landmines still threaten the villagers.|地雷は今も村人を脅かしている。
+beverage|名|飲み物|alcoholic beverages=アルコール飲料|Beverages are not included in the price.|飲み物は料金に含まれない。
+reef|名|礁；岩礁|coral reef=サンゴ礁|The ship struck a reef and sank.|船は岩礁に当たって沈んだ。
+microbe|名|微生物；細菌|harmful microbes=有害な細菌|Millions of microbes live in the soil.|土の中には何百万もの微生物がいる。
+deadline|名|締め切り|meet a deadline=締め切りに間に合う;miss a deadline=締め切りに遅れる|We worked all night to meet the deadline.|締め切りに間に合わせるため徹夜で働いた。
+scenery|名|景色|beautiful scenery=美しい景色|The scenery in the Alps is wonderful.|アルプスの景色はすばらしい。
+plot|名・動|（物語の）筋；陰謀；をたくらむ|plot against 〜=〜に対して陰謀を企てる;the plot thickens=話が込み入ってくる|The plot of the novel is hard to follow.|その小説の筋は追いにくい。
+sculpture|名|彫刻|a bronze sculpture=ブロンズ像|A stone sculpture stands in the park.|公園に石の彫刻が立っている。
+aboriginal|形|先住の；（A〜）アボリジニの|aboriginal culture=先住民の文化|Aboriginal art is known for its dots.|アボリジニの美術は点描で知られる。
+irrelevant|形|無関係の；的外れの|be irrelevant to 〜=〜と無関係である|Your question is irrelevant to the topic.|君の質問は話題と無関係だ。
+sensory|形|感覚の|sensory organ=感覚器官|The eye is a sensory organ.|目は感覚器官である。
+click|動・名|クリックする；カチッという音|click on 〜=〜をクリックする|Click on the icon to open the file.|アイコンをクリックしてファイルを開きなさい。
+clip|動・名|を切り取る；をとめる；クリップ；短い映像|paper clip=紙ばさみ;video clip=短い動画|She clipped the article from the newspaper.|彼女は新聞からその記事を切り抜いた。
+withdraw|動|を引き出す；撤退する；を取り消す|withdraw from 〜=〜から撤退する;withdraw money=お金を引き出す|He withdrew some money from the bank.|彼は銀行からお金を引き出した。
+yawn|動・名|あくびをする；あくび|stifle a yawn=あくびをかみ殺す|The students yawned during the lecture.|学生たちは講義中にあくびをした。
+blink|動・名|まばたきする；まばたき|in the blink of an eye=またたく間に|He looked at me without blinking.|彼はまばたきもせず私を見た。
+dye|動・名|を染める；染料|dye A B=AをB色に染める;hair dye=毛染め|She dyed her hair brown.|彼女は髪を茶色に染めた。
+spill|動・名|をこぼす；こぼれる；流出|oil spill=石油流出;spill the beans=秘密をもらす|I spilled coffee on my shirt.|シャツにコーヒーをこぼした。
+drift|動・名|漂う；漂流|drift apart=疎遠になる;drift off=うとうとする|The boat drifted out to sea.|ボートは沖へ流された。
+pin|名・動|ピン；をピンで留める|pin A to B=AをBに留める;pin down 〜=〜をはっきりさせる|She pinned the note to the board.|彼女はメモを掲示板に留めた。
+cortex|名|（脳の）皮質|cerebral cortex=大脳皮質|The cortex controls complex thought.|皮質は複雑な思考をつかさどる。
+syndrome|名|症候群|Down syndrome=ダウン症|The syndrome affects one child in a thousand.|その症候群は子ども千人に一人に見られる。
+chamber|名|部屋；会議所；議院|chamber music=室内楽;chamber of commerce=商工会議所|The king was buried in a secret chamber.|王は秘密の部屋に埋葬された。
+cattle|名|牛（複数扱い）|a herd of cattle=牛の群れ;raise cattle=牛を飼う|The cattle are eating grass.|牛が草を食べている。
+fluid|名・形|流体；流動的な|body fluid=体液|Drink plenty of fluids when you are sick.|病気のときは水分を十分とりなさい。
+priest|名|聖職者；司祭|a Buddhist priest=僧侶|The priest blessed the couple.|司祭は二人を祝福した。
+offspring|名|（動物・人の）子|produce offspring=子を産む|The mother protects her offspring.|母親は子を守る。
+deforestation|名|森林破壊|stop deforestation=森林破壊を止める|Deforestation destroys animal habitats.|森林破壊は動物の生息地を壊す。
+format|名・動|形式；を初期化する|in digital format=デジタル形式で|The book is also sold in digital format.|その本はデジタル版でも売られている。
+republic|名|共和国|the Republic of 〜=〜共和国|The country became a republic in 1949.|その国は1949年に共和国になった。
+consent|動・名|同意する；同意|consent to 〜=〜に同意する;informed consent=（医療の）説明に基づく同意;without A's consent=Aの同意なしに|Her parents consented to the marriage.|両親は結婚に同意した。
+cosmetic|形・名|美容の；表面的な；（〜s）化粧品|cosmetic surgery=美容外科手術|She spends little on cosmetics.|彼女は化粧品にあまりお金を使わない。
+delicate|形|繊細な；扱いにくい|a delicate issue=扱いの難しい問題|This is a delicate glass; handle it carefully.|これは壊れやすいグラスなので丁寧に扱って。
+mild|形|穏やかな；軽い|a mild climate=温和な気候;mild symptoms=軽い症状|We had a mild winter this year.|今年は穏やかな冬だった。
+magnificent|形|壮大な；見事な|a magnificent view=壮大な眺め|The palace is magnificent.|その宮殿は壮大だ。
+whisper|動・名|ささやく；ささやき|in a whisper=ひそひそ声で|She whispered something in my ear.|彼女は私の耳に何かささやいた。
+startle|動|をびっくりさせる|be startled by 〜=〜にびっくりする|The sudden noise startled the baby.|突然の音に赤ちゃんはびっくりした。
+offend|動|の気分を害する；罪を犯す|be offended by 〜=〜に腹を立てる|I didn't mean to offend you.|あなたの気分を害するつもりはなかった。
+compute|動|を計算する|compute the cost=費用を計算する|The program computes the average.|そのプログラムは平均を計算する。
+flip|動|をひっくり返す；をはじく|flip a coin=コインを投げて決める;flip through 〜=〜をパラパラめくる|Flip the pancake after two minutes.|2分たったらパンケーキを裏返しなさい。
+rub|動|をこする|rub one's eyes=目をこする;rub A the wrong way=Aの神経を逆なでする|He rubbed his eyes and yawned.|彼は目をこすってあくびをした。
+descend|動|降りる；下る|be descended from 〜=〜の子孫である;descend from 〜=〜から降りる|The plane began to descend.|飛行機は降下し始めた。
+parliament|名|議会|a Member of Parliament=（英国などの）国会議員|Parliament will vote on the law today.|議会は今日その法律を採決する。
+troop|名|（〜s）軍隊；群れ|send troops=軍隊を派遣する;withdraw troops=撤兵する|The government sent troops to the border.|政府は国境に軍隊を送った。
+outbreak|名|（病気・戦争の）発生|an outbreak of 〜=〜の発生|There was an outbreak of flu at school.|学校でインフルエンザが発生した。
+chaos|名|大混乱|in chaos=大混乱で;throw A into chaos=Aを混乱に陥れる|The storm threw the city into chaos.|嵐は街を大混乱に陥れた。
+horror|名|恐怖|in horror=ぞっとして;horror film=ホラー映画|She watched the accident in horror.|彼女は事故をぞっとして見ていた。
+pollen|名|花粉|pollen allergy=花粉症|Bees carry pollen from flower to flower.|ハチは花から花へ花粉を運ぶ。
+irrigation|名|かんがい|an irrigation system=かんがい設備|Irrigation turned the desert into farmland.|かんがいは砂漠を農地に変えた。
+dose|名|（薬の）1回分；服用量|a lethal dose=致死量;in small doses=少量ずつ|Take one dose after each meal.|毎食後に1回分を服用しなさい。
+suicide|名|自殺|suicide prevention=自殺予防|The town set up a suicide prevention hotline.|町は自殺予防の電話相談を設けた。
+feast|名・動|ごちそう；宴会；大いに食べる|feast on 〜=〜をたっぷり食べる|The villagers prepared a feast.|村人たちはごちそうを用意した。
+proverb|名|ことわざ|as the proverb goes=ことわざにあるように|This proverb teaches us patience.|このことわざは忍耐を教えてくれる。
+signature|名|署名；特徴|put one's signature to 〜=〜に署名する|We need your signature on this form.|この用紙にあなたの署名が必要です。
+tuition|名|授業料；授業|tuition fee=授業料|College tuition keeps rising.|大学の授業料は上がり続けている。
+kidney|名|腎臓|kidney transplant=腎臓移植|He gave one of his kidneys to his brother.|彼は弟に腎臓の1つを提供した。
+grief|名|深い悲しみ|be overcome with grief=悲しみに打ちひしがれる;come to grief=失敗する|She couldn't hide her grief.|彼女は悲しみを隠せなかった。
+skull|名|頭蓋骨|fracture one's skull=頭蓋骨を折る|The skull protects the brain.|頭蓋骨は脳を守っている。
+tomb|名|墓|a royal tomb=王家の墓|The tomb was built for a queen.|その墓は女王のために建てられた。
+monk|名|修道士；僧|a Buddhist monk=僧侶|The monks live a simple life.|修道士たちは質素に暮らす。
+infinite|形|無限の|an infinite number of 〜=無限の〜|The universe seems infinite.|宇宙は無限のように思える。
+probable|形|ありそうな|It is probable that 〜=おそらく〜だろう|It is probable that he will win.|彼はおそらく勝つだろう。
+ambiguous|形|あいまいな；二通りに取れる|an ambiguous answer=あいまいな答え|The contract contains ambiguous words.|その契約書にはあいまいな語句がある。
+static|形・名|静的な；変化のない；静電気|static electricity=静電気|Prices have remained static this year.|今年、物価は変わっていない。
+gradual|形|徐々の|a gradual change=徐々の変化|We saw a gradual improvement in his health.|彼の健康は徐々によくなった。
+vocal|形|声の；はっきり意見を言う|vocal cords=声帯;be vocal about 〜=〜について積極的に発言する|She is a vocal critic of the plan.|彼女はその計画を声高に批判している。
+refresh|動|を元気づける；を新たにする|refresh one's memory=記憶を新たにする|A cold drink will refresh you.|冷たい飲み物で元気になるよ。
+bloom|動・名|花が咲く；開花|in full bloom=満開で|The roses are in full bloom.|バラが満開だ。
+spray|動・名|を吹きかける；しぶき|spray A on B=AをBに吹きかける|He sprayed water on the plants.|彼は植物に水を吹きかけた。
+diagnose|動|を診断する|be diagnosed with 〜=〜と診断される|She was diagnosed with cancer.|彼女はがんと診断された。
+cram|動|を詰め込む；詰め込み勉強をする|cram school=塾;cram for 〜=〜のために詰め込み勉強をする|He crammed for the exam all night.|彼は試験のため一晩中詰め込んだ。
+flock|名・動|（鳥・羊の）群れ；群がる|a flock of sheep=羊の群れ;flock to 〜=〜に押し寄せる|Tourists flock to the beach in summer.|夏には観光客が浜に押し寄せる。
+distort|動|をゆがめる|distort the facts=事実をゆがめる|The report distorted the facts.|その報告は事実をゆがめていた。
+headline|名|（新聞の）見出し|make headlines=大きく報道される|The scandal made headlines around the world.|その醜聞は世界中で大きく報じられた。
+internship|名|実務研修；インターンシップ|do an internship=インターンをする|She did an internship at a bank.|彼女は銀行でインターンをした。
+pill|名|錠剤|sleeping pill=睡眠薬;a bitter pill to swallow=受け入れがたいこと|Take two pills before bed.|寝る前に2錠飲みなさい。
+mutation|名|突然変異|genetic mutation=遺伝子の突然変異|A mutation made the virus stronger.|突然変異でウイルスは強くなった。
+posture|名|姿勢|good posture=よい姿勢|Poor posture can cause back pain.|悪い姿勢は腰痛の原因になりうる。
+funeral|名|葬式|attend a funeral=葬儀に参列する|Hundreds of people attended his funeral.|何百人もが彼の葬儀に参列した。
+triumph|名・動|勝利；勝つ|triumph over 〜=〜に打ち勝つ;in triumph=勝ち誇って|The team triumphed over its rivals.|チームは宿敵に勝利した。
+ally|名・動|同盟国；味方；同盟する|ally oneself with 〜=〜と同盟する|The two countries are close allies.|両国は緊密な同盟国だ。
+county|名|（米）郡；（英）州|county council=州議会|The county built a new hospital.|郡は新しい病院を建てた。
+behalf|名|利益；代理|on behalf of 〜=〜を代表して;on A's behalf=Aに代わって|I am speaking on behalf of my class.|私はクラスを代表して話しています。
+interval|名|間隔；合間|at intervals=時々;at regular intervals=一定の間隔で|The bus runs at ten-minute intervals.|バスは10分間隔で走っている。
+vacuum|名・動|真空；に掃除機をかける|vacuum cleaner=掃除機;in a vacuum=孤立して|Sound cannot travel in a vacuum.|音は真空中を伝わらない。
+collision|名|衝突|a collision with 〜=〜との衝突;head-on collision=正面衝突|Two people were hurt in the collision.|その衝突で2人がけがをした。
+landmark|名|目印；画期的な出来事|a landmark decision=画期的な判決|The tower is a famous landmark.|その塔は有名な目印だ。
+supreme|形|最高の|the Supreme Court=最高裁判所|The Supreme Court changed the ruling.|最高裁は判決を変えた。
+naked|形|裸の；むき出しの|with the naked eye=肉眼で|You can see the planet with the naked eye.|その惑星は肉眼で見える。
+disabled|形|障害のある|the disabled=障害のある人々|The building is easy for disabled people to use.|その建物は障害のある人にも使いやすい。
+partial|形|部分的な；不公平な；大好きで|be partial to 〜=〜が大好きである|The project was only a partial success.|計画は部分的な成功にすぎなかった。
+sole|形|唯一の|the sole purpose=唯一の目的|He was the sole survivor of the accident.|彼は事故の唯一の生存者だった。
+spatial|形|空間の|spatial awareness=空間認識|Puzzles improve spatial skills.|パズルは空間能力を高める。
+neat|形|きちんとした；すてきな|neat and tidy=きちんと片づいた|Her room is always neat.|彼女の部屋はいつもきちんとしている。
+tidy|形・動|きちんとした；を片づける|tidy up 〜=〜を片づける|Please tidy your desk before you leave.|帰る前に机を片づけなさい。
+regain|動|を取り戻す|regain consciousness=意識を取り戻す|He regained consciousness in the hospital.|彼は病院で意識を取り戻した。
+invade|動|に侵入する|invade A's privacy=Aのプライバシーを侵害する|The army invaded the neighboring country.|軍は隣国に侵攻した。
+squeeze|動|を絞る；を押し込む|squeeze A into B=AをBに押し込む|She squeezed a lemon over the fish.|彼女は魚にレモンを絞った。
+utter|動・形|を口に出す；まったくの|utter a word=一言発する;utter nonsense=まったくのたわごと|He left without uttering a word.|彼は一言も言わずに去った。
+steer|動|を操縦する；を導く|steer clear of 〜=〜を避ける|He steered the boat toward the shore.|彼はボートを岸へ向けた。
+soak|動|を浸す；をずぶぬれにする|be soaked to the skin=ずぶぬれになる;soak up 〜=〜を吸収する|Soak the beans in water overnight.|豆を一晩水に浸しなさい。
+stir|動|をかき混ぜる；をかき立てる|stir up 〜=〜を引き起こす|Stir the soup slowly.|スープをゆっくりかき混ぜなさい。
+transplant|名・動|移植；を移植する|heart transplant=心臓移植|She is waiting for a liver transplant.|彼女は肝臓移植を待っている。
+intrigue|動・名|の興味をそそる；陰謀|be intrigued by 〜=〜に興味をそそられる|The mystery intrigued scientists.|その謎は科学者の興味をそそった。
+swell|動|膨らむ；腫れる|swell with pride=誇らしさで胸がいっぱいになる|His ankle began to swell.|彼の足首が腫れ始めた。
+unfold|動|を広げる；展開する|unfold a map=地図を広げる|The story unfolds in a small village.|物語は小さな村で展開する。
+awaken|動|を目覚めさせる；目覚める|awaken A to B=AにBを気づかせる|The film awakened people to the danger.|その映画は人々に危険を気づかせた。
+sweatshop|名|（低賃金・悪条件の）搾取工場|sweatshop labor=搾取的労働|The shirts were made in a sweatshop.|そのシャツは搾取工場で作られた。
+clash|動・名|衝突する；対立|clash with 〜=〜と衝突する|Protesters clashed with the police.|抗議者は警察と衝突した。
+placebo|名|偽薬|placebo effect=偽薬効果|Half of the patients received a placebo.|患者の半数は偽薬を与えられた。
+nursery|名|託児所；子ども部屋；苗床|nursery school=保育園;nursery rhyme=童謡|She takes her son to nursery every morning.|彼女は毎朝息子を保育所に送る。
+spouse|名|配偶者|a former spouse=元配偶者|You may bring your spouse to the party.|パーティーに配偶者を連れてきてよい。

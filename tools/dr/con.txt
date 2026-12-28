@@ -1,0 +1,48 @@
+( ) the heavy rain, the game went on.|Despite,Although,However,Because|大雨にもかかわらず試合は続いた。|後ろが名詞だけ → 前置詞 despite
+( ) it was raining hard, the game went on.|Although,Despite,During,In spite of|激しく雨が降っていたが、試合は続いた。|後ろが主語＋動詞 → 接続詞 although
+She likes cities, ( ) her brother prefers the country.|whereas,despite,during,because of|彼女は都会が好きだが、一方、兄は田舎を好む。|whereas＝一方で（接続詞）
+He fell asleep ( ) the lecture.|during,while,when,as|彼は講義の間に眠ってしまった。|後ろが名詞 → during
+He fell asleep ( ) the teacher was speaking.|while,during,for,throughout|先生が話している間に彼は眠ってしまった。|後ろが主語＋動詞 → while
+The trip was canceled ( ) the storm.|because of,because,since,as|嵐のため旅行は中止になった。|because of＋名詞
+The trip was canceled ( ) a storm was coming.|because,because of,due to,owing to|嵐が近づいていたので旅行は中止になった。|because＋主語＋動詞
+( ) you hurry, you will miss the train.|Unless,If,Without,Despite|急がなければ列車に乗り遅れるよ。|unless＝もし〜でなければ
+( ) your help, I would have failed.|Without,Unless,Despite,Although|あなたの助けがなければ失敗していただろう。|without＋名詞（仮定法の条件）
+He worked hard ( ) he could support his family.|so that,so as to,in order to,because of|彼は家族を養えるように懸命に働いた。|so that＋主語＋can／could
+I'll wait here ( ) you come back.|until,by,by the time,during|あなたが戻るまでここで待ちます。|until＝〜までずっと
+Finish the work ( ) Friday.|by,until,while,during|金曜までにその仕事を終えなさい。|by＝期限「〜までに」
+( ) the time I got there, the shop had closed.|By,Until,During,While|私が着いた時にはもう店は閉まっていた。|by the time＋主語＋動詞
+( ) his age, he looks very young.|For,Because,While,Although|年の割に彼はとても若く見える。|for one's age
+( ) that he is only ten, he plays very well.|Considering,Despite,Although,During|まだ10歳だということを考えると、彼はとても上手に演奏する。|considering (that) 〜
+You can go out ( ) you finish your homework.|provided that,in spite of,due to,as if|宿題を終えるなら外出してよい。|provided that＝もし〜ならば
+Take a map ( ) you get lost.|in case,in case of,unless,so that|道に迷うといけないから地図を持って行きなさい。|in case＋主語＋動詞
+( ) fire, use the stairs.|In case of,In case,Unless,While|火事の場合は階段を使ってください。|in case of＋名詞
+( ) I know, he is still in Kyoto.|As far as,As long as,As soon as,As well as|私の知る限り、彼はまだ京都にいる。|as far as＝範囲の「限り」
+You can use my car ( ) you drive carefully.|as long as,as far as,as well as,as soon as|注意して運転するなら私の車を使ってよい。|as long as＝条件の「限り」
+( ) he arrived home, he began to cook.|As soon as,As long as,As far as,As if|家に着くとすぐに彼は料理を始めた。|as soon as＝〜するとすぐに
+She talks ( ) she knew everything.|as if,even if,as far as,so that|彼女はまるで何でも知っているかのように話す。|as if＋仮定法
+( ) you may go, you will be welcomed.|Wherever,Whatever,Whoever,However|どこへ行っても歓迎されるでしょう。|wherever＝たとえどこへ〜しても
+( ) hard you try, you cannot change the past.|However,Whatever,Whenever,Despite|どんなに頑張っても過去は変えられない。|however＋形容詞・副詞
+( ) you decide, I will support you.|Whatever,However,Wherever,Although|あなたが何を決めても私は応援します。|whatever は decide の目的語
+The law was changed ( ) strong opposition.|in the face of,even though,whereas,as though|強い反対にもかかわらず法律は変えられた。|in the face of＋名詞
+( ) of the students, only two passed.|Out,Among,Though,While|その学生たちのうち合格したのは2人だけだった。|out of 〜「〜のうち」
+( ) being tired, she kept on working.|In spite of,Although,Even if,While she|疲れていたにもかかわらず彼女は働き続けた。|in spite of＋名詞・動名詞
+Now ( ) you are eighteen, you can vote.|that,when,since,because|もう18歳なのだから投票できる。|now that＝今や〜だから
+( ) it comes to law, she is an expert.|When,If,As,While|法律のことになると、彼女は専門家だ。|when it comes to 〜
+We went home early ( ) avoid the traffic.|so as to,so that,in order that,because of|渋滞を避けるため早めに帰った。|so as to＋動詞の原形
+( ) for the noise, the room was perfect.|Except,Besides,Although,Unless|騒音を除けば、その部屋は完璧だった。|except for 〜
+( ) being a lawyer, she writes novels.|Besides,Beside,Although,Unless|彼女は弁護士であるうえに小説も書く。|besides 〜に加えて／beside 〜の横に
+( ) the contrary, the plan was a success.|On,In,At,For|それどころか、その計画は成功だった。|on the contrary
+He neither smokes ( ) drinks.|nor,or,and,but|彼はたばこも酒もやらない。|neither A nor B
+It was not I ( ) my brother who called.|but,and,or,nor|電話したのは私ではなく兄だ。|not A but B
+( ) you like it or not, you must go.|Whether,If,Though,Unless|好むと好まざるとにかかわらず行かなければならない。|whether A or not
+Scarcely had he left ( ) it began to rain.|when,than,that,as|彼が出るとすぐに雨が降り出した。|scarcely A when B／no sooner A than B
+The plan was expensive. ( ), it was accepted by everyone.|Nevertheless,Therefore,For example,Similarly|その計画は費用がかかった。それにもかかわらず、全員に受け入れられた。|予想と逆 → nevertheless
+He had no evidence. ( ), the judge did not believe him.|Therefore,Nevertheless,Otherwise,On the other hand|彼には証拠がなかった。したがって裁判官は彼を信じなかった。|原因 → 結果
+You must pay the fine by Monday. ( ), you may have to go to court.|Otherwise,Moreover,In contrast,Similarly|月曜までに罰金を払わなければならない。さもないと裁判所へ行くことになるかもしれない。|otherwise＝さもなければ
+The apartment is small. ( ), it is far from the station.|Moreover,Therefore,Instead,For instance|そのアパートは狭い。そのうえ、駅から遠い。|同じ向きの情報を足す → moreover
+Some animals sleep very little. ( ), horses need only about three hours a day.|For instance,However,As a result,Instead|ほとんど眠らない動物もいる。例えば、馬は1日に約3時間しか必要としない。|具体例 → for instance
+She did not take the train. ( ), she walked all the way home.|Instead,Therefore,Moreover,For example|彼女は電車に乗らなかった。その代わり、家までずっと歩いた。|instead＝その代わりに
+In Japan, cars drive on the left. In France, ( ), they drive on the right.|by contrast,as a result,for example,in addition|日本では車は左側を走る。対照的に、フランスでは右側を走る。|by contrast＝対照的に
+The oil supply was cut off, and ( ) prices rose sharply.|thus,nevertheless,otherwise,instead|石油の供給が断たれ、こうして価格が急騰した。|thus＝したがって、こうして
+He speaks five languages; ( ), he is a born translator.|in other words,on the contrary,otherwise,by contrast|彼は5か国語を話す。言い換えれば、生まれながらの翻訳者だ。|言い直し → in other words
+The first test failed. The second one, ( ), was a great success.|however,therefore,for example,moreover|1回目の試験は失敗した。しかし、2回目は大成功だった。|however＝しかし（文中に入れられる）
