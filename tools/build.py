@@ -73,11 +73,14 @@ for w in W:
                 h=W[qid[t]-1]
                 if len(h['i'])<8 and all(w['w'].lower() not in x[0].lower() for x in h['i']):h['i'].append([w['w'],re.split('[；]',w['m'])[0]])
 # 書き足した覚え方と言い換え(memo/*.txt = 語|覚え方|言い換え)。もとからある語は変えない
+BW={}
+for w in W:BW.setdefault(w['w'],[]).append(w)
 for f in sorted(glob.glob('memo/*.txt')):
     for l in open(f):
-        q,k,p=l.rstrip('\n').split('|');w=W[qid[q.lower()]-1]
-        if not w['k']:w['k']=k
-        if p and not w['pa']:w['pa']='≒ '+p
+        q,k,p=l.rstrip('\n').split('|');
+        for w in BW[q]:
+            if not w['k']:w['k']=k
+            if p and not w['pa']:w['pa']='≒ '+p
 books={b:[qid[k] for k in BK[b]] for b in KEY}
 # ---- 使い方の問題
 D={}

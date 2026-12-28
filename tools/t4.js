@@ -1,6 +1,6 @@
 // 忘却曲線・解説の設定の確認
 const T=require('./t.js');(async()=>{const{b,p}=await T.open({viewport:{width:390,height:844},deviceScaleFactor:1});
-await p.goto('http://localhost:8123/');await p.waitForFunction(()=>window.T&&T.L.length);await p.evaluate(()=>{document.querySelector('#op')?.remove();T.S.voice=false});
+await p.goto('http://localhost:'+(process.env.PT||8123)+'/');await p.waitForFunction(()=>window.T&&T.L.length);await p.evaluate(()=>{document.querySelector('#op')?.remove();T.S.voice=false});
 // 60日ぶんの記録を作る
 console.log(await p.evaluate(()=>{const day=n=>{const d=new Date();d.setDate(d.getDate()-n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
  const o={};for(const[name,gs]of Object.entries({即答:[4,4,4],正解:[3,3,3,3,3],遅い:[2,2,2,2],誤答から:[1,3,3,3,3],途中で誤答:[3,3,1,3,3]})){const p={};let off=300;const iv=[];for(const g of gs){if(p.l){const v=T.ivl(p);iv.push(v);off-=v}const keep=p.l;p.l=keep&&day(off+iv.at(-1));T.grade(p,g);p.l=day(off);/* 今日との差で計算されるので下で直接確かめる */}o[name]=p.s}
