@@ -435,7 +435,7 @@ function openUp(now){const o=$('#op');if(!o||o.classList.contains('o')||(!L.leng
 /* ---------- ホーム画面に追加・記録の引っ越し ---------- */
 const solo=()=>navigator.standalone===true||matchMedia('(display-mode:standalone)').matches,web=()=>!window.claude;let INS=null;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();INS=e});addEventListener('appinstalled',()=>{INS=null;addBtn()});
-const addBtn=()=>{$('#add').hidden=!web()||solo();$('#mv').hidden=!web()};
+const addBtn=()=>{$('#add').hidden=!web()||solo();$('#mv').hidden=false};
 function addSheet(){if(INS){INS.prompt();return}
   const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),li=a=>`<ol class="how">${a.map(x=>`<li>${x}</li>`).join('')}</ol>`,ic='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 6.5 12 2.8l4 3.7M8 10H5v11h14V10h-3"/></svg>';
   openSheet(`<h2>ホーム画面に追加</h2>${ios?`<p class="cnt" style="margin-top:4px">iPhoneでは、最後の操作だけSafariで行います。</p>${li([`画面の下の <b class="kb">…</b> を押す<small>下に ${ic} が出ているときは、それを押して3へ</small>`,`<b class="kb">${ic} 共有</b> を押す`,'<b class="kb">ホーム画面に追加</b> を押す<small>見えないときは、一覧を下へ送るか「もっと見る」を押す</small>','右上の <b class="kb">追加</b> を押す'])}<p class="cnt">Safari以外（LINEやGitHubアプリの中など）で開いているときは、先にSafariで開いてください。</p>`:li(['ブラウザのメニューを開く','<b class="kb">ホーム画面に追加</b> または <b class="kb">インストール</b> を押す'])}<p class="cnt" style="margin-top:8px">${Object.keys(P).length?'iPhoneでは、Safariの学習記録はホーム画面のアプリに引き継がれません。先に「記録」の画面の「記録をコピー」を押し、アプリを開いて「記録を読み込む」に貼り付けてください。':'学習記録は、ホーム画面のアプリとSafariで別々に残ります。追加してから始めるのがおすすめです。'}</p><div class="btns"><button class="btn pri" data-close>閉じる</button></div>`)}
